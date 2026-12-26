@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "tag": "c:ingots/chromium"
+    },
+    "M": {
+      "tag": "c:ingots/molybdenum"
+    },
+    "P": {
+      "item": "earths_core:peridotite_core"
+    }
+  },
+  "pattern": [
+    "PCM"
+  ],
+  "result": {
+    "count": 4,
+    "id": "earths_core:thermal_composite"
+  }
+}

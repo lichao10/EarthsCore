@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "earths_core:item/raw_ice_ether"
+  }
+}

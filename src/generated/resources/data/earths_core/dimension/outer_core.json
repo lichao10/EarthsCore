@@ -1,0 +1,11 @@
+{
+  "type": "earths_core:outer_core",
+  "generator": {
+    "type": "earths_core:deep_slice",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "earths_core:outer_core"
+    },
+    "layer": "outer_core"
+  }
+}

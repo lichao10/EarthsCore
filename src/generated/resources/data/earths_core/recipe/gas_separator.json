@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:bucket"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "P": {
+      "item": "earths_core:fluid_pipe"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "earths_core:stainless_steel_ingot"
+    }
+  },
+  "pattern": [
+    "SGS",
+    "PBP",
+    "SRS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:gas_separator"
+  }
+}

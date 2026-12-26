@@ -1,0 +1,11 @@
+{
+  "type": "earths_core:lower_mantle",
+  "generator": {
+    "type": "earths_core:deep_slice",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "earths_core:lower_mantle"
+    },
+    "layer": "lower_mantle"
+  }
+}

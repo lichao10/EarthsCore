@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "earths_core:core_shield_alloy"
+    },
+    "P": {
+      "item": "earths_core:plasma_drill_bit"
+    },
+    "S": {
+      "item": "earths_core:superconducting_coil"
+    }
+  },
+  "pattern": [
+    " S ",
+    "SPS",
+    " A "
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:electromagnetic_probe"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "earths_core:copper_plate"
+    },
+    "D": {
+      "item": "earths_core:drill_bit"
+    },
+    "M": {
+      "item": "earths_core:metal_worker"
+    },
+    "P": {
+      "item": "earths_core:iron_plate"
+    },
+    "R": {
+      "item": "earths_core:steel_rod"
+    },
+    "S": {
+      "item": "earths_core:steel_plate"
+    }
+  },
+  "pattern": [
+    "SCS",
+    "RMR",
+    "PDP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:core_miner"
+  }
+}

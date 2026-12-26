@@ -1,0 +1,378 @@
+{
+  "c:ingots/aluminum": {
+    "replace": false,
+    "values": [
+      "earths_core:aluminum_ingot"
+    ]
+  },
+  "c:ingots/bronze": {
+    "replace": false,
+    "values": [
+      "earths_core:bronze_ingot"
+    ]
+  },
+  "c:ingots/chromium": {
+    "replace": false,
+    "values": [
+      "earths_core:chromium_ingot"
+    ]
+  },
+  "c:ingots/lead": {
+    "replace": false,
+    "values": [
+      "earths_core:lead_ingot"
+    ]
+  },
+  "c:ingots/molybdenum": {
+    "replace": false,
+    "values": [
+      "earths_core:molybdenum_ingot"
+    ]
+  },
+  "c:ingots/nickel": {
+    "replace": false,
+    "values": [
+      "earths_core:nickel_ingot"
+    ]
+  },
+  "c:ingots/nickel_steel": {
+    "replace": false,
+    "values": [
+      "earths_core:nickel_steel_ingot"
+    ]
+  },
+  "c:ingots/pressure_alloy": {
+    "replace": false,
+    "values": [
+      "earths_core:pressure_alloy_ingot"
+    ]
+  },
+  "c:ingots/stainless_steel": {
+    "replace": false,
+    "values": [
+      "earths_core:stainless_steel_ingot"
+    ]
+  },
+  "c:ingots/steel": {
+    "replace": false,
+    "values": [
+      "earths_core:steel_ingot"
+    ]
+  },
+  "c:ingots/tin": {
+    "replace": false,
+    "values": [
+      "earths_core:tin_ingot"
+    ]
+  },
+  "c:ingots/tungsten": {
+    "replace": false,
+    "values": [
+      "earths_core:tungsten_ingot"
+    ]
+  },
+  "c:ingots/zinc": {
+    "replace": false,
+    "values": [
+      "earths_core:zinc_ingot"
+    ]
+  },
+  "c:ingots": {
+    "replace": false,
+    "values": [
+      "#c:ingots/aluminum",
+      "#c:ingots/tin",
+      "#c:ingots/lead",
+      "#c:ingots/zinc",
+      "#c:ingots/nickel",
+      "#c:ingots/chromium",
+      "#c:ingots/tungsten",
+      "#c:ingots/molybdenum"
+    ]
+  },
+  "c:ores/aluminum": {
+    "replace": false,
+    "values": [
+      "earths_core:bauxite_ore",
+      "earths_core:deepslate_bauxite_ore"
+    ]
+  },
+  "c:ores/chromium": {
+    "replace": false,
+    "values": [
+      "earths_core:chromite_ore",
+      "earths_core:deepslate_chromite_ore"
+    ]
+  },
+  "c:ores/lead": {
+    "replace": false,
+    "values": [
+      "earths_core:galena_ore",
+      "earths_core:deepslate_galena_ore"
+    ]
+  },
+  "c:ores/molybdenum": {
+    "replace": false,
+    "values": [
+      "earths_core:molybdenite_ore",
+      "earths_core:deepslate_molybdenite_ore"
+    ]
+  },
+  "c:ores/nickel": {
+    "replace": false,
+    "values": [
+      "earths_core:pentlandite_ore",
+      "earths_core:deepslate_pentlandite_ore"
+    ]
+  },
+  "c:ores/tin": {
+    "replace": false,
+    "values": [
+      "earths_core:cassiterite_ore",
+      "earths_core:deepslate_cassiterite_ore"
+    ]
+  },
+  "c:ores/tungsten": {
+    "replace": false,
+    "values": [
+      "earths_core:wolframite_ore",
+      "earths_core:deepslate_wolframite_ore"
+    ]
+  },
+  "c:ores/zinc": {
+    "replace": false,
+    "values": [
+      "earths_core:sphalerite_ore",
+      "earths_core:deepslate_sphalerite_ore"
+    ]
+  },
+  "c:plates/aluminum": {
+    "replace": false,
+    "values": [
+      "earths_core:aluminum_plate"
+    ]
+  },
+  "c:plates/bronze": {
+    "replace": false,
+    "values": [
+      "earths_core:bronze_plate"
+    ]
+  },
+  "c:plates/chromium": {
+    "replace": false,
+    "values": [
+      "earths_core:chromium_plate"
+    ]
+  },
+  "c:plates/copper": {
+    "replace": false,
+    "values": [
+      "earths_core:copper_plate"
+    ]
+  },
+  "c:plates/iron": {
+    "replace": false,
+    "values": [
+      "earths_core:iron_plate"
+    ]
+  },
+  "c:plates/lead": {
+    "replace": false,
+    "values": [
+      "earths_core:lead_plate"
+    ]
+  },
+  "c:plates/molybdenum": {
+    "replace": false,
+    "values": [
+      "earths_core:molybdenum_plate"
+    ]
+  },
+  "c:plates/nickel": {
+    "replace": false,
+    "values": [
+      "earths_core:nickel_plate"
+    ]
+  },
+  "c:plates/nickel_steel": {
+    "replace": false,
+    "values": [
+      "earths_core:nickel_steel_plate"
+    ]
+  },
+  "c:plates/stainless_steel": {
+    "replace": false,
+    "values": [
+      "earths_core:stainless_steel_plate"
+    ]
+  },
+  "c:plates/steel": {
+    "replace": false,
+    "values": [
+      "earths_core:steel_plate"
+    ]
+  },
+  "c:plates/tin": {
+    "replace": false,
+    "values": [
+      "earths_core:tin_plate"
+    ]
+  },
+  "c:plates/tungsten": {
+    "replace": false,
+    "values": [
+      "earths_core:tungsten_plate"
+    ]
+  },
+  "c:plates/zinc": {
+    "replace": false,
+    "values": [
+      "earths_core:zinc_plate"
+    ]
+  },
+  "c:raw_materials/aluminum": {
+    "replace": false,
+    "values": [
+      "earths_core:bauxite_raw"
+    ]
+  },
+  "c:raw_materials/chromium": {
+    "replace": false,
+    "values": [
+      "earths_core:chromite_raw"
+    ]
+  },
+  "c:raw_materials/lead": {
+    "replace": false,
+    "values": [
+      "earths_core:galena_raw"
+    ]
+  },
+  "c:raw_materials/molybdenum": {
+    "replace": false,
+    "values": [
+      "earths_core:molybdenite_raw"
+    ]
+  },
+  "c:raw_materials/nickel": {
+    "replace": false,
+    "values": [
+      "earths_core:pentlandite_raw"
+    ]
+  },
+  "c:raw_materials/tin": {
+    "replace": false,
+    "values": [
+      "earths_core:cassiterite_raw"
+    ]
+  },
+  "c:raw_materials/tungsten": {
+    "replace": false,
+    "values": [
+      "earths_core:wolframite_raw"
+    ]
+  },
+  "c:raw_materials/zinc": {
+    "replace": false,
+    "values": [
+      "earths_core:sphalerite_raw"
+    ]
+  },
+  "c:raw_materials": {
+    "replace": false,
+    "values": [
+      "#c:raw_materials/aluminum",
+      "#c:raw_materials/tin",
+      "#c:raw_materials/lead",
+      "#c:raw_materials/zinc",
+      "#c:raw_materials/nickel",
+      "#c:raw_materials/chromium",
+      "#c:raw_materials/tungsten",
+      "#c:raw_materials/molybdenum"
+    ]
+  },
+  "c:rods/aluminum": {
+    "replace": false,
+    "values": [
+      "earths_core:aluminum_rod"
+    ]
+  },
+  "c:rods/bronze": {
+    "replace": false,
+    "values": [
+      "earths_core:bronze_rod"
+    ]
+  },
+  "c:rods/chromium": {
+    "replace": false,
+    "values": [
+      "earths_core:chromium_rod"
+    ]
+  },
+  "c:rods/copper": {
+    "replace": false,
+    "values": [
+      "earths_core:copper_rod"
+    ]
+  },
+  "c:rods/iron": {
+    "replace": false,
+    "values": [
+      "earths_core:iron_rod"
+    ]
+  },
+  "c:rods/lead": {
+    "replace": false,
+    "values": [
+      "earths_core:lead_rod"
+    ]
+  },
+  "c:rods/molybdenum": {
+    "replace": false,
+    "values": [
+      "earths_core:molybdenum_rod"
+    ]
+  },
+  "c:rods/nickel": {
+    "replace": false,
+    "values": [
+      "earths_core:nickel_rod"
+    ]
+  },
+  "c:rods/nickel_steel": {
+    "replace": false,
+    "values": [
+      "earths_core:nickel_steel_rod"
+    ]
+  },
+  "c:rods/stainless_steel": {
+    "replace": false,
+    "values": [
+      "earths_core:stainless_steel_rod"
+    ]
+  },
+  "c:rods/steel": {
+    "replace": false,
+    "values": [
+      "earths_core:steel_rod"
+    ]
+  },
+  "c:rods/tin": {
+    "replace": false,
+    "values": [
+      "earths_core:tin_rod"
+    ]
+  },
+  "c:rods/tungsten": {
+    "replace": false,
+    "values": [
+      "earths_core:tungsten_rod"
+    ]
+  },
+  "c:rods/zinc": {
+    "replace": false,
+    "values": [
+      "earths_core:zinc_rod"
+    ]
+  }
+}

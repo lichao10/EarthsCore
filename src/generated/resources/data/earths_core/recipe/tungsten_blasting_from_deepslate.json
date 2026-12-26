@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "ingredient": {
+    "item": "earths_core:deepslate_wolframite_ore"
+  },
+  "result": {
+    "count": 1,
+    "id": "earths_core:tungsten_ingot"
+  }
+}

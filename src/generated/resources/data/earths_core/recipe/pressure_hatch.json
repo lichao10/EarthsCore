@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "earths_core:core_casing"
+    },
+    "H": {
+      "item": "earths_core:core_pressure_hull"
+    }
+  },
+  "pattern": [
+    "HC",
+    "HC",
+    "HC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:pressure_hatch"
+  }
+}

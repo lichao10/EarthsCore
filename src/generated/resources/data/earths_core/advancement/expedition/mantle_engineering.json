@@ -1,0 +1,26 @@
+{
+  "parent": "earths_core:expedition/thermal_project",
+  "criteria": {
+    "certified": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.earths_core.mantle_engineering.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "earths_core:hpht_press"
+    },
+    "title": {
+      "translate": "advancement.earths_core.mantle_engineering.title"
+    }
+  },
+  "requirements": [
+    [
+      "certified"
+    ]
+  ]
+}

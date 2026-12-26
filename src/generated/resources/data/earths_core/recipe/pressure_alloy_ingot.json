@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "tag": "c:ingots/chromium"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "N": {
+      "tag": "c:ingots/nickel"
+    }
+  },
+  "pattern": [
+    "INC"
+  ],
+  "result": {
+    "count": 4,
+    "id": "earths_core:pressure_alloy_ingot"
+  }
+}

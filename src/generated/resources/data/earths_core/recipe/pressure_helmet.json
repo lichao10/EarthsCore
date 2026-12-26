@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "earths_core:pressure_alloy_ingot"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "T": {
+      "item": "earths_core:thermal_composite"
+    }
+  },
+  "pattern": [
+    "AAA",
+    "TGT"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:pressure_helmet"
+  }
+}

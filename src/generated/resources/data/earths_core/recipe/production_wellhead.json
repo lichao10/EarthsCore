@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "P": {
+      "item": "earths_core:fluid_pipe"
+    },
+    "S": {
+      "item": "earths_core:steel_plate"
+    },
+    "W": {
+      "item": "earths_core:wellhead"
+    }
+  },
+  "pattern": [
+    "SPS",
+    "CWC",
+    "SPS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:production_wellhead"
+  }
+}

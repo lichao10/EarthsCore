@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "earths_core:phase_ceramic"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "I": {
+      "item": "earths_core:core_shield_alloy"
+    },
+    "P": {
+      "item": "earths_core:geophysical_scanner"
+    },
+    "S": {
+      "item": "earths_core:superconducting_coil"
+    },
+    "T": {
+      "item": "earths_core:thermal_composite"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "SPT",
+    "III"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:deep_observatory"
+  }
+}

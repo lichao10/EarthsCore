@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "earths_core:superconducting_coil"
+    },
+    "H": {
+      "item": "earths_core:core_pressure_hull"
+    },
+    "L": {
+      "item": "earths_core:life_support_station"
+    },
+    "O": {
+      "item": "earths_core:oxygen_cell"
+    },
+    "P": {
+      "item": "earths_core:phase_ceramic"
+    },
+    "S": {
+      "item": "earths_core:core_casing"
+    }
+  },
+  "pattern": [
+    "PCP",
+    "OLS",
+    "PHP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:habitat_controller"
+  }
+}

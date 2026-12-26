@@ -1,0 +1,15 @@
+{
+  "type": "earths_core:processing",
+  "energy": 80,
+  "ingredients": [
+    {
+      "item": "earths_core:nickel_steel_ingot"
+    }
+  ],
+  "machine": "metal_worker",
+  "result": {
+    "count": 1,
+    "id": "earths_core:nickel_steel_plate"
+  },
+  "time": 3
+}

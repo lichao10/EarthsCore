@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "earths_core:battery"
+    },
+    "C": {
+      "item": "earths_core:copper_plate"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "P": {
+      "item": "earths_core:steel_plate"
+    },
+    "S": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "GCG",
+    "PBP",
+    "ISI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:rover_dock"
+  }
+}

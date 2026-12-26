@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "earths_core:block/mantle_pressure_hull"
+    }
+  }
+}

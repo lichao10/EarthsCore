@@ -1,0 +1,146 @@
+{
+  "earths_core:inner_core": {
+    "has_precipitation": false,
+    "temperature": 2.0,
+    "downfall": 0.0,
+    "carvers": {},
+    "features": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "spawn_costs": {},
+    "spawners": {
+      "ambient": [],
+      "axolotls": [],
+      "creature": [],
+      "misc": [],
+      "monster": [],
+      "underground_water_creature": [],
+      "water_ambient": [],
+      "water_creature": []
+    },
+    "effects": {
+      "fog_color": 3753563,
+      "sky_color": 3753563,
+      "water_color": 3688786,
+      "water_fog_color": 2636099
+    }
+  },
+  "earths_core:lower_mantle": {
+    "has_precipitation": false,
+    "temperature": 2.0,
+    "downfall": 0.0,
+    "carvers": {},
+    "features": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "spawn_costs": {},
+    "spawners": {
+      "ambient": [],
+      "axolotls": [],
+      "creature": [],
+      "misc": [],
+      "monster": [],
+      "underground_water_creature": [],
+      "water_ambient": [],
+      "water_creature": []
+    },
+    "effects": {
+      "fog_color": 4865360,
+      "sky_color": 4865360,
+      "water_color": 3688786,
+      "water_fog_color": 2636099
+    }
+  },
+  "earths_core:mantle": {
+    "has_precipitation": false,
+    "temperature": 2.0,
+    "downfall": 0.0,
+    "carvers": {},
+    "features": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "spawn_costs": {},
+    "spawners": {
+      "ambient": [],
+      "axolotls": [],
+      "creature": [],
+      "misc": [],
+      "monster": [],
+      "underground_water_creature": [],
+      "water_ambient": [],
+      "water_creature": []
+    },
+    "effects": {
+      "fog_color": 3491115,
+      "sky_color": 3491115,
+      "water_color": 3688786,
+      "water_fog_color": 2636099
+    }
+  },
+  "earths_core:outer_core": {
+    "has_precipitation": false,
+    "temperature": 2.0,
+    "downfall": 0.0,
+    "carvers": {},
+    "features": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "spawn_costs": {},
+    "spawners": {
+      "ambient": [],
+      "axolotls": [],
+      "creature": [],
+      "misc": [],
+      "monster": [],
+      "underground_water_creature": [],
+      "water_ambient": [],
+      "water_creature": []
+    },
+    "effects": {
+      "fog_color": 7090210,
+      "sky_color": 7090210,
+      "water_color": 3688786,
+      "water_fog_color": 2636099
+    }
+  }
+}

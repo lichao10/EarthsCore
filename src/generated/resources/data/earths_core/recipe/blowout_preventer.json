@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    }
+  },
+  "pattern": [
+    "IPI",
+    "IPI",
+    "III"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:blowout_preventer"
+  }
+}

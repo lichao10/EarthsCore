@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "earths_core:pressure_alloy_ingot"
+    },
+    "T": {
+      "item": "earths_core:thermal_composite"
+    }
+  },
+  "pattern": [
+    "T T",
+    "ATA",
+    "AAA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:pressure_suit"
+  }
+}

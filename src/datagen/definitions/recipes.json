@@ -1,0 +1,3629 @@
+{
+  "active_cooler": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "ACA",
+      "PFP",
+      "ABA"
+    ],
+    "key": {
+      "A": {
+        "item": "earths_core:pressure_alloy_ingot"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "P": {
+        "item": "earths_core:fluid_pipe"
+      },
+      "F": {
+        "item": "earths_core:cooling_unit"
+      },
+      "B": {
+        "item": "minecraft:bucket"
+      }
+    },
+    "result": {
+      "id": "earths_core:active_cooler",
+      "count": 1
+    }
+  },
+  "alloy_furnace": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "III",
+      "CFC",
+      "IRI"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "F": {
+        "item": "minecraft:blast_furnace"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "result": {
+      "id": "earths_core:alloy_furnace",
+      "count": 1
+    }
+  },
+  "aluminum_plate": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:aluminum_ingot"
+      }
+    ],
+    "result": {
+      "id": "earths_core:aluminum_plate",
+      "count": 1
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "aluminum_rod": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:aluminum_plate"
+      }
+    ],
+    "result": {
+      "id": "earths_core:aluminum_rod",
+      "count": 2
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "basalt": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "CC",
+      "CC"
+    ],
+    "key": {
+      "C": {
+        "item": "earths_core:basalt_core"
+      }
+    },
+    "result": {
+      "id": "earths_core:basalt",
+      "count": 1
+    }
+  },
+  "battery": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "LCL",
+      "CRC",
+      "LCL"
+    ],
+    "key": {
+      "L": {
+        "tag": "c:ingots/lead"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "result": {
+      "id": "earths_core:battery",
+      "count": 1
+    }
+  },
+  "blowout_preventer": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "IPI",
+      "IPI",
+      "III"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "P": {
+        "item": "minecraft:piston"
+      }
+    },
+    "result": {
+      "id": "earths_core:blowout_preventer",
+      "count": 1
+    }
+  },
+  "bronze_alloy": {
+    "type": "earths_core:processing",
+    "machine": "alloy_furnace",
+    "ingredients": [
+      {
+        "item": "minecraft:copper_ingot"
+      },
+      {
+        "tag": "c:ingots/tin"
+      }
+    ],
+    "result": {
+      "id": "earths_core:bronze_ingot",
+      "count": 2
+    },
+    "energy": 160,
+    "time": 8,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "bronze_plate": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:bronze_ingot"
+      }
+    ],
+    "result": {
+      "id": "earths_core:bronze_plate",
+      "count": 1
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "bronze_rod": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:bronze_plate"
+      }
+    ],
+    "result": {
+      "id": "earths_core:bronze_rod",
+      "count": 2
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "carbide_drill_bit": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      " T ",
+      "TBT",
+      " T "
+    ],
+    "key": {
+      "T": {
+        "item": "earths_core:tungsten_carbide"
+      },
+      "B": {
+        "item": "earths_core:drill_bit"
+      }
+    },
+    "result": {
+      "id": "earths_core:carbide_drill_bit",
+      "count": 1
+    }
+  },
+  "casing_segment": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "I I",
+      "I I",
+      "I I"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "result": {
+      "id": "earths_core:casing_segment",
+      "count": 8
+    }
+  },
+  "chromium_blasting_from_deepslate": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:deepslate_chromite_ore"
+    },
+    "result": {
+      "id": "earths_core:chromium_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "chromium_blasting_from_ore": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:chromite_ore"
+    },
+    "result": {
+      "id": "earths_core:chromium_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "chromium_blasting_from_raw": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:chromite_raw"
+    },
+    "result": {
+      "id": "earths_core:chromium_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "chromium_plate": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:chromium_ingot"
+      }
+    ],
+    "result": {
+      "id": "earths_core:chromium_plate",
+      "count": 1
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "chromium_rod": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:chromium_plate"
+      }
+    ],
+    "result": {
+      "id": "earths_core:chromium_rod",
+      "count": 2
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "chromium_smelting_from_deepslate": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:deepslate_chromite_ore"
+    },
+    "result": {
+      "id": "earths_core:chromium_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "chromium_smelting_from_ore": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:chromite_ore"
+    },
+    "result": {
+      "id": "earths_core:chromium_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "chromium_smelting_from_raw": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:chromite_raw"
+    },
+    "result": {
+      "id": "earths_core:chromium_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "cooling_tower": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "SRS",
+      "PBP",
+      "SRS"
+    ],
+    "key": {
+      "S": {
+        "item": "earths_core:steel_plate"
+      },
+      "R": {
+        "item": "earths_core:iron_rod"
+      },
+      "P": {
+        "item": "earths_core:fluid_pipe"
+      },
+      "B": {
+        "item": "minecraft:bucket"
+      }
+    },
+    "result": {
+      "id": "earths_core:cooling_tower",
+      "count": 1
+    }
+  },
+  "cooling_unit": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "ICI",
+      "CBC",
+      "ICI"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "B": {
+        "item": "minecraft:bucket"
+      }
+    },
+    "result": {
+      "id": "earths_core:cooling_unit",
+      "count": 1
+    }
+  },
+  "copper_plate": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "minecraft:copper_ingot"
+      }
+    ],
+    "result": {
+      "id": "earths_core:copper_plate",
+      "count": 1
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "copper_rod": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:copper_plate"
+      }
+    ],
+    "result": {
+      "id": "earths_core:copper_rod",
+      "count": 2
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "core_analyzer": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "IGI",
+      "RCR",
+      "III"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "result": {
+      "id": "earths_core:core_analyzer",
+      "count": 1
+    }
+  },
+  "core_casing": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "ACA",
+      "CSC",
+      "ACA"
+    ],
+    "key": {
+      "A": {
+        "item": "earths_core:core_shield_alloy"
+      },
+      "C": {
+        "item": "earths_core:superconducting_coil"
+      },
+      "S": {
+        "item": "earths_core:mantle_casing"
+      }
+    },
+    "result": {
+      "id": "earths_core:core_casing",
+      "count": 4
+    }
+  },
+  "core_pressure_hull": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "PPP",
+      "PCP",
+      "PPP"
+    ],
+    "key": {
+      "P": {
+        "item": "earths_core:core_shield_alloy"
+      },
+      "C": {
+        "item": "earths_core:core_casing"
+      }
+    },
+    "result": {
+      "id": "earths_core:core_pressure_hull",
+      "count": 8
+    }
+  },
+  "core_shield_alloy": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "PBT"
+    ],
+    "key": {
+      "P": {
+        "item": "earths_core:phase_ceramic"
+      },
+      "B": {
+        "item": "earths_core:bridgmanite_core"
+      },
+      "T": {
+        "tag": "c:ingots/tungsten"
+      }
+    },
+    "result": {
+      "id": "earths_core:core_shield_alloy",
+      "count": 4
+    }
+  },
+  "deep_cargo_port": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "SCS",
+      "PBP",
+      "IRI"
+    ],
+    "key": {
+      "S": {
+        "item": "earths_core:steel_plate"
+      },
+      "C": {
+        "item": "earths_core:copper_plate"
+      },
+      "P": {
+        "item": "earths_core:pressure_feedthrough"
+      },
+      "B": {
+        "item": "earths_core:battery"
+      },
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "result": {
+      "id": "earths_core:deep_cargo_port",
+      "count": 1
+    }
+  },
+  "deep_observatory": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "CGC",
+      "SPT",
+      "III"
+    ],
+    "key": {
+      "C": {
+        "item": "earths_core:phase_ceramic"
+      },
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "S": {
+        "item": "earths_core:superconducting_coil"
+      },
+      "P": {
+        "item": "earths_core:geophysical_scanner"
+      },
+      "T": {
+        "item": "earths_core:thermal_composite"
+      },
+      "I": {
+        "item": "earths_core:core_shield_alloy"
+      }
+    },
+    "result": {
+      "id": "earths_core:deep_observatory",
+      "count": 1
+    }
+  },
+  "deep_relay": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "CSC",
+      "RIR",
+      "CCC"
+    ],
+    "key": {
+      "C": {
+        "item": "earths_core:phase_ceramic"
+      },
+      "S": {
+        "item": "earths_core:superconducting_coil"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "I": {
+        "item": "earths_core:core_shield_alloy"
+      }
+    },
+    "result": {
+      "id": "earths_core:deep_relay",
+      "count": 1
+    }
+  },
+  "derrick": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "I I",
+      " I ",
+      "I I"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "result": {
+      "id": "earths_core:derrick",
+      "count": 4
+    }
+  },
+  "descent_capsule": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "AGA",
+      "TCT",
+      "ABA"
+    ],
+    "key": {
+      "A": {
+        "item": "earths_core:pressure_alloy_ingot"
+      },
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "T": {
+        "item": "earths_core:thermal_composite"
+      },
+      "C": {
+        "item": "earths_core:engineering_console"
+      },
+      "B": {
+        "item": "minecraft:bucket"
+      }
+    },
+    "result": {
+      "id": "earths_core:descent_capsule",
+      "count": 1
+    }
+  },
+  "drill_bit": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      " I ",
+      "III",
+      " I "
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "result": {
+      "id": "earths_core:drill_bit",
+      "count": 1
+    }
+  },
+  "drill_controller": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "IRI",
+      "ICI",
+      "III"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "C": {
+        "item": "minecraft:comparator"
+      }
+    },
+    "result": {
+      "id": "earths_core:drill_controller",
+      "count": 1
+    }
+  },
+  "drill_pipe": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "S S",
+      "S S",
+      "S S"
+    ],
+    "key": {
+      "S": {
+        "item": "earths_core:steel_rod"
+      }
+    },
+    "result": {
+      "id": "earths_core:drill_pipe",
+      "count": 8
+    }
+  },
+  "eclogite": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "CC",
+      "CC"
+    ],
+    "key": {
+      "C": {
+        "item": "earths_core:eclogite_core"
+      }
+    },
+    "result": {
+      "id": "earths_core:eclogite",
+      "count": 1
+    }
+  },
+  "electric_furnace": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "ICI",
+      "RFR",
+      "III"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "F": {
+        "item": "minecraft:furnace"
+      }
+    },
+    "result": {
+      "id": "earths_core:electric_furnace",
+      "count": 1
+    }
+  },
+  "electromagnetic_probe": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      " S ",
+      "SPS",
+      " A "
+    ],
+    "key": {
+      "S": {
+        "item": "earths_core:superconducting_coil"
+      },
+      "P": {
+        "item": "earths_core:plasma_drill_bit"
+      },
+      "A": {
+        "item": "earths_core:core_shield_alloy"
+      }
+    },
+    "result": {
+      "id": "earths_core:electromagnetic_probe",
+      "count": 1
+    }
+  },
+  "electromagnetic_surveyor": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "CRC",
+      "GSG",
+      "III"
+    ],
+    "key": {
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "S": {
+        "item": "earths_core:magnetometer"
+      },
+      "I": {
+        "item": "earths_core:steel_ingot"
+      }
+    },
+    "result": {
+      "id": "earths_core:electromagnetic_surveyor",
+      "count": 1
+    }
+  },
+  "empty_can": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      " I ",
+      "I I",
+      " I "
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "result": {
+      "id": "earths_core:empty_can",
+      "count": 4
+    }
+  },
+  "engineering_console": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "GGG",
+      "RCR",
+      "III"
+    ],
+    "key": {
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "C": {
+        "item": "earths_core:drill_controller"
+      },
+      "I": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "result": {
+      "id": "earths_core:engineering_console",
+      "count": 1
+    }
+  },
+  "fe_cable": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "RRR",
+      "CCC",
+      "RRR"
+    ],
+    "key": {
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "result": {
+      "id": "earths_core:fe_cable",
+      "count": 8
+    }
+  },
+  "ferropericlase": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "CC",
+      "CC"
+    ],
+    "key": {
+      "C": {
+        "item": "earths_core:ferropericlase_core"
+      }
+    },
+    "result": {
+      "id": "earths_core:ferropericlase",
+      "count": 1
+    }
+  },
+  "field_guide": {
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+      {
+        "item": "minecraft:book"
+      },
+      {
+        "item": "minecraft:compass"
+      }
+    ],
+    "result": {
+      "id": "earths_core:field_guide"
+    }
+  },
+  "fluid_pipe": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "III",
+      "G G",
+      "III"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "G": {
+        "item": "minecraft:glass"
+      }
+    },
+    "result": {
+      "id": "earths_core:fluid_pipe",
+      "count": 8
+    }
+  },
+  "fuel_generator": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "IRI",
+      "IFI",
+      "CCC"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "F": {
+        "item": "minecraft:furnace"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "result": {
+      "id": "earths_core:fuel_generator",
+      "count": 1
+    }
+  },
+  "gabbro": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "CC",
+      "CC"
+    ],
+    "key": {
+      "C": {
+        "item": "earths_core:gabbro_core"
+      }
+    },
+    "result": {
+      "id": "earths_core:gabbro",
+      "count": 1
+    }
+  },
+  "gas_separator": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "SGS",
+      "PBP",
+      "SRS"
+    ],
+    "key": {
+      "S": {
+        "item": "earths_core:stainless_steel_ingot"
+      },
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "P": {
+        "item": "earths_core:fluid_pipe"
+      },
+      "B": {
+        "item": "minecraft:bucket"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "result": {
+      "id": "earths_core:gas_separator",
+      "count": 1
+    }
+  },
+  "geological_hammer": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "III",
+      " S ",
+      " S "
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "id": "earths_core:geological_hammer",
+      "count": 1
+    }
+  },
+  "geological_terminal": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "GGG",
+      "RCR",
+      "III"
+    ],
+    "key": {
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "C": {
+        "item": "earths_core:survey_station"
+      },
+      "I": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "result": {
+      "id": "earths_core:geological_terminal",
+      "count": 1
+    }
+  },
+  "geophysical_scanner": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "GRG",
+      "ASA",
+      "CCC"
+    ],
+    "key": {
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "A": {
+        "item": "earths_core:pressure_alloy_ingot"
+      },
+      "S": {
+        "item": "earths_core:seismometer"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "result": {
+      "id": "earths_core:geophysical_scanner",
+      "count": 1
+    }
+  },
+  "geothermal_generator": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "ICI",
+      "PFP",
+      "ICI"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "P": {
+        "item": "earths_core:fluid_pipe"
+      },
+      "F": {
+        "item": "earths_core:fuel_generator"
+      }
+    },
+    "result": {
+      "id": "earths_core:geothermal_generator",
+      "count": 1
+    }
+  },
+  "gneiss": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "CC",
+      "CC"
+    ],
+    "key": {
+      "C": {
+        "item": "earths_core:gneiss_core"
+      }
+    },
+    "result": {
+      "id": "earths_core:gneiss",
+      "count": 1
+    }
+  },
+  "granulite": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "CC",
+      "CC"
+    ],
+    "key": {
+      "C": {
+        "item": "earths_core:granulite_core"
+      }
+    },
+    "result": {
+      "id": "earths_core:granulite",
+      "count": 1
+    }
+  },
+  "gravimeter": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "GRG",
+      "SCS",
+      "III"
+    ],
+    "key": {
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "S": {
+        "item": "earths_core:steel_rod"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "I": {
+        "item": "earths_core:steel_ingot"
+      }
+    },
+    "result": {
+      "id": "earths_core:gravimeter",
+      "count": 1
+    }
+  },
+  "habitat_controller": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "PCP",
+      "OLS",
+      "PHP"
+    ],
+    "key": {
+      "P": {
+        "item": "earths_core:phase_ceramic"
+      },
+      "C": {
+        "item": "earths_core:superconducting_coil"
+      },
+      "O": {
+        "item": "earths_core:oxygen_cell"
+      },
+      "L": {
+        "item": "earths_core:life_support_station"
+      },
+      "S": {
+        "item": "earths_core:core_casing"
+      },
+      "H": {
+        "item": "earths_core:core_pressure_hull"
+      }
+    },
+    "result": {
+      "id": "earths_core:habitat_controller",
+      "count": 1
+    }
+  },
+  "heat_exchanger": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "SPS",
+      "CBC",
+      "SPS"
+    ],
+    "key": {
+      "S": {
+        "item": "earths_core:stainless_steel_plate"
+      },
+      "P": {
+        "item": "earths_core:fluid_pipe"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "B": {
+        "item": "minecraft:bucket"
+      }
+    },
+    "result": {
+      "id": "earths_core:heat_exchanger",
+      "count": 1
+    }
+  },
+  "hpht_core_shield": {
+    "type": "earths_core:processing",
+    "machine": "hpht_press",
+    "ingredients": [
+      {
+        "item": "earths_core:bridgmanite_core"
+      },
+      {
+        "item": "earths_core:phase_ceramic"
+      }
+    ],
+    "result": {
+      "id": "earths_core:core_shield_alloy",
+      "count": 8
+    },
+    "energy": 2400,
+    "time": 10,
+    "temperature": 1750,
+    "pressure": 24000
+  },
+  "hpht_phase_ceramic": {
+    "type": "earths_core:processing",
+    "machine": "hpht_press",
+    "ingredients": [
+      {
+        "item": "earths_core:ringwoodite_core"
+      },
+      {
+        "item": "earths_core:thermal_composite"
+      }
+    ],
+    "result": {
+      "id": "earths_core:phase_ceramic",
+      "count": 8
+    },
+    "energy": 1600,
+    "time": 8,
+    "temperature": 1450,
+    "pressure": 14000
+  },
+  "hpht_press": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "AAA",
+      "PFP",
+      "ARA"
+    ],
+    "key": {
+      "A": {
+        "item": "earths_core:pressure_alloy_ingot"
+      },
+      "P": {
+        "item": "minecraft:piston"
+      },
+      "F": {
+        "item": "earths_core:alloy_furnace"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "result": {
+      "id": "earths_core:hpht_press",
+      "count": 1
+    }
+  },
+  "injection_wellhead": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "SPS",
+      "MWM",
+      "SPS"
+    ],
+    "key": {
+      "S": {
+        "item": "earths_core:steel_plate"
+      },
+      "P": {
+        "item": "earths_core:fluid_pipe"
+      },
+      "M": {
+        "item": "earths_core:mud_pump"
+      },
+      "W": {
+        "item": "earths_core:wellhead"
+      }
+    },
+    "result": {
+      "id": "earths_core:injection_wellhead",
+      "count": 1
+    }
+  },
+  "iron_plate": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "minecraft:iron_ingot"
+      }
+    ],
+    "result": {
+      "id": "earths_core:iron_plate",
+      "count": 1
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "iron_rod": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:iron_plate"
+      }
+    ],
+    "result": {
+      "id": "earths_core:iron_rod",
+      "count": 2
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "item_pipe": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "III",
+      "H H",
+      "III"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "H": {
+        "item": "minecraft:hopper"
+      }
+    },
+    "result": {
+      "id": "earths_core:item_pipe",
+      "count": 8
+    }
+  },
+  "lead_blasting_from_deepslate": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:deepslate_galena_ore"
+    },
+    "result": {
+      "id": "earths_core:lead_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "lead_blasting_from_ore": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:galena_ore"
+    },
+    "result": {
+      "id": "earths_core:lead_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "lead_blasting_from_raw": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:galena_raw"
+    },
+    "result": {
+      "id": "earths_core:lead_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "lead_plate": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:lead_ingot"
+      }
+    ],
+    "result": {
+      "id": "earths_core:lead_plate",
+      "count": 1
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "lead_rod": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:lead_plate"
+      }
+    ],
+    "result": {
+      "id": "earths_core:lead_rod",
+      "count": 2
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "lead_smelting_from_deepslate": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:deepslate_galena_ore"
+    },
+    "result": {
+      "id": "earths_core:lead_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "lead_smelting_from_ore": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:galena_ore"
+    },
+    "result": {
+      "id": "earths_core:lead_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "lead_smelting_from_raw": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:galena_raw"
+    },
+    "result": {
+      "id": "earths_core:lead_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "life_support_station": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "IGI",
+      "CMC",
+      "IRI"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "M": {
+        "item": "earths_core:mud_pump"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "result": {
+      "id": "earths_core:life_support_station",
+      "count": 1
+    }
+  },
+  "logging_probe": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      " C ",
+      "GRG",
+      " S "
+    ],
+    "key": {
+      "C": {
+        "item": "earths_core:copper_plate"
+      },
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "S": {
+        "item": "earths_core:steel_rod"
+      }
+    },
+    "result": {
+      "id": "earths_core:logging_probe",
+      "count": 1
+    }
+  },
+  "lubricant_can": {
+    "type": "earths_core:processing",
+    "machine": "refinery",
+    "ingredients": [
+      {
+        "item": "earths_core:oil_can"
+      },
+      {
+        "item": "minecraft:coal"
+      }
+    ],
+    "result": {
+      "id": "earths_core:lubricant_can",
+      "count": 4
+    },
+    "energy": 100,
+    "time": 4,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "magnetometer": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "GRG",
+      "CRC",
+      "SSS"
+    ],
+    "key": {
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "S": {
+        "item": "earths_core:bronze_ingot"
+      }
+    },
+    "result": {
+      "id": "earths_core:magnetometer",
+      "count": 1
+    }
+  },
+  "mantle_casing": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "PAP",
+      "ASA",
+      "PAP"
+    ],
+    "key": {
+      "P": {
+        "item": "earths_core:phase_ceramic"
+      },
+      "A": {
+        "item": "earths_core:core_shield_alloy"
+      },
+      "S": {
+        "item": "earths_core:thermal_casing"
+      }
+    },
+    "result": {
+      "id": "earths_core:mantle_casing",
+      "count": 4
+    }
+  },
+  "mantle_pressure_hull": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "PPP",
+      "PCP",
+      "PPP"
+    ],
+    "key": {
+      "P": {
+        "item": "earths_core:nickel_steel_plate"
+      },
+      "C": {
+        "item": "earths_core:mantle_casing"
+      }
+    },
+    "result": {
+      "id": "earths_core:mantle_pressure_hull",
+      "count": 8
+    }
+  },
+  "metal_worker": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "IPI",
+      "CRC",
+      "III"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "P": {
+        "item": "minecraft:piston"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "result": {
+      "id": "earths_core:metal_worker",
+      "count": 1
+    }
+  },
+  "mission_control": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "GCG",
+      "RTR",
+      "III"
+    ],
+    "key": {
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "C": {
+        "item": "earths_core:superconducting_coil"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "T": {
+        "item": "earths_core:geological_terminal"
+      },
+      "I": {
+        "item": "earths_core:steel_plate"
+      }
+    },
+    "result": {
+      "id": "earths_core:mission_control",
+      "count": 1
+    }
+  },
+  "molybdenum_blasting_from_deepslate": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:deepslate_molybdenite_ore"
+    },
+    "result": {
+      "id": "earths_core:molybdenum_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "molybdenum_blasting_from_ore": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:molybdenite_ore"
+    },
+    "result": {
+      "id": "earths_core:molybdenum_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "molybdenum_blasting_from_raw": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:molybdenite_raw"
+    },
+    "result": {
+      "id": "earths_core:molybdenum_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "molybdenum_plate": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:molybdenum_ingot"
+      }
+    ],
+    "result": {
+      "id": "earths_core:molybdenum_plate",
+      "count": 1
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "molybdenum_rod": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:molybdenum_plate"
+      }
+    ],
+    "result": {
+      "id": "earths_core:molybdenum_rod",
+      "count": 2
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "molybdenum_smelting_from_deepslate": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:deepslate_molybdenite_ore"
+    },
+    "result": {
+      "id": "earths_core:molybdenum_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "molybdenum_smelting_from_ore": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:molybdenite_ore"
+    },
+    "result": {
+      "id": "earths_core:molybdenum_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "molybdenum_smelting_from_raw": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:molybdenite_raw"
+    },
+    "result": {
+      "id": "earths_core:molybdenum_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "mud_pump": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "III",
+      "CBC",
+      "IRI"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "B": {
+        "item": "minecraft:bucket"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "result": {
+      "id": "earths_core:mud_pump",
+      "count": 1
+    }
+  },
+  "nickel_blasting_from_deepslate": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:deepslate_pentlandite_ore"
+    },
+    "result": {
+      "id": "earths_core:nickel_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "nickel_blasting_from_ore": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:pentlandite_ore"
+    },
+    "result": {
+      "id": "earths_core:nickel_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "nickel_blasting_from_raw": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:pentlandite_raw"
+    },
+    "result": {
+      "id": "earths_core:nickel_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "nickel_plate": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:nickel_ingot"
+      }
+    ],
+    "result": {
+      "id": "earths_core:nickel_plate",
+      "count": 1
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "nickel_rod": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:nickel_plate"
+      }
+    ],
+    "result": {
+      "id": "earths_core:nickel_rod",
+      "count": 2
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "nickel_smelting_from_deepslate": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:deepslate_pentlandite_ore"
+    },
+    "result": {
+      "id": "earths_core:nickel_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "nickel_smelting_from_ore": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:pentlandite_ore"
+    },
+    "result": {
+      "id": "earths_core:nickel_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "nickel_smelting_from_raw": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:pentlandite_raw"
+    },
+    "result": {
+      "id": "earths_core:nickel_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "nickel_steel_alloy": {
+    "type": "earths_core:processing",
+    "machine": "alloy_furnace",
+    "ingredients": [
+      {
+        "item": "earths_core:steel_ingot"
+      },
+      {
+        "tag": "c:ingots/nickel"
+      }
+    ],
+    "result": {
+      "id": "earths_core:nickel_steel_ingot",
+      "count": 2
+    },
+    "energy": 160,
+    "time": 8,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "nickel_steel_plate": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:nickel_steel_ingot"
+      }
+    ],
+    "result": {
+      "id": "earths_core:nickel_steel_plate",
+      "count": 1
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "nickel_steel_rod": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:nickel_steel_plate"
+      }
+    ],
+    "result": {
+      "id": "earths_core:nickel_steel_rod",
+      "count": 2
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "phase_ceramic": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "RTR"
+    ],
+    "key": {
+      "R": {
+        "item": "earths_core:ringwoodite_core"
+      },
+      "T": {
+        "item": "earths_core:thermal_composite"
+      }
+    },
+    "result": {
+      "id": "earths_core:phase_ceramic",
+      "count": 4
+    }
+  },
+  "plasma_drill_bit": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      " A ",
+      "ABA",
+      " P "
+    ],
+    "key": {
+      "A": {
+        "item": "earths_core:core_shield_alloy"
+      },
+      "B": {
+        "item": "earths_core:thermal_drill_bit"
+      },
+      "P": {
+        "item": "earths_core:phase_ceramic"
+      }
+    },
+    "result": {
+      "id": "earths_core:plasma_drill_bit",
+      "count": 1
+    }
+  },
+  "plasma_drive": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "ACA",
+      "RFR",
+      "ACA"
+    ],
+    "key": {
+      "A": {
+        "item": "earths_core:core_shield_alloy"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "F": {
+        "item": "minecraft:furnace"
+      }
+    },
+    "result": {
+      "id": "earths_core:plasma_drive",
+      "count": 1
+    }
+  },
+  "post_perovskite": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "CC",
+      "CC"
+    ],
+    "key": {
+      "C": {
+        "item": "earths_core:post_perovskite_core"
+      }
+    },
+    "result": {
+      "id": "earths_core:post_perovskite",
+      "count": 1
+    }
+  },
+  "pressure_alloy_ingot": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "INC"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "N": {
+        "tag": "c:ingots/nickel"
+      },
+      "C": {
+        "tag": "c:ingots/chromium"
+      }
+    },
+    "result": {
+      "id": "earths_core:pressure_alloy_ingot",
+      "count": 4
+    }
+  },
+  "pressure_casing": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "A A",
+      "A A",
+      "A A"
+    ],
+    "key": {
+      "A": {
+        "item": "earths_core:pressure_alloy_ingot"
+      }
+    },
+    "result": {
+      "id": "earths_core:pressure_casing",
+      "count": 16
+    }
+  },
+  "pressure_feedthrough": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "HCH",
+      "FPI",
+      "HCH"
+    ],
+    "key": {
+      "H": {
+        "item": "earths_core:core_pressure_hull"
+      },
+      "C": {
+        "item": "earths_core:copper_plate"
+      },
+      "F": {
+        "item": "earths_core:fe_cable"
+      },
+      "P": {
+        "item": "earths_core:fluid_pipe"
+      },
+      "I": {
+        "item": "earths_core:item_pipe"
+      }
+    },
+    "result": {
+      "id": "earths_core:pressure_feedthrough",
+      "count": 1
+    }
+  },
+  "pressure_hatch": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "HC",
+      "HC",
+      "HC"
+    ],
+    "key": {
+      "H": {
+        "item": "earths_core:core_pressure_hull"
+      },
+      "C": {
+        "item": "earths_core:core_casing"
+      }
+    },
+    "result": {
+      "id": "earths_core:pressure_hatch",
+      "count": 1
+    }
+  },
+  "pressure_helmet": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "AAA",
+      "TGT"
+    ],
+    "key": {
+      "A": {
+        "item": "earths_core:pressure_alloy_ingot"
+      },
+      "T": {
+        "item": "earths_core:thermal_composite"
+      },
+      "G": {
+        "item": "minecraft:glass"
+      }
+    },
+    "result": {
+      "id": "earths_core:pressure_helmet",
+      "count": 1
+    }
+  },
+  "pressure_rover": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "GCG",
+      "SBS",
+      "IRI"
+    ],
+    "key": {
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "C": {
+        "item": "earths_core:copper_plate"
+      },
+      "S": {
+        "item": "earths_core:steel_plate"
+      },
+      "B": {
+        "item": "earths_core:battery"
+      },
+      "I": {
+        "item": "earths_core:iron_rod"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "result": {
+      "id": "earths_core:pressure_rover",
+      "count": 1
+    }
+  },
+  "pressure_suit": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "T T",
+      "ATA",
+      "AAA"
+    ],
+    "key": {
+      "A": {
+        "item": "earths_core:pressure_alloy_ingot"
+      },
+      "T": {
+        "item": "earths_core:thermal_composite"
+      }
+    },
+    "result": {
+      "id": "earths_core:pressure_suit",
+      "count": 1
+    }
+  },
+  "pressure_window": {
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+      "HGH",
+      "GGG",
+      "HGH"
+    ],
+    "key": {
+      "H": {
+        "item": "earths_core:core_pressure_hull"
+      },
+      "G": {
+        "item": "minecraft:glass"
+      }
+    },
+    "result": {
+      "id": "earths_core:pressure_window",
+      "count": 4
+    }
+  },
+  "probe_launcher": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "SCS",
+      "APA",
+      "III"
+    ],
+    "key": {
+      "S": {
+        "item": "earths_core:superconducting_coil"
+      },
+      "C": {
+        "item": "earths_core:core_shield_alloy"
+      },
+      "A": {
+        "item": "earths_core:phase_ceramic"
+      },
+      "P": {
+        "item": "earths_core:plasma_drive"
+      },
+      "I": {
+        "item": "earths_core:steel_ingot"
+      }
+    },
+    "result": {
+      "id": "earths_core:probe_launcher",
+      "count": 1
+    }
+  },
+  "production_wellhead": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "SPS",
+      "CWC",
+      "SPS"
+    ],
+    "key": {
+      "S": {
+        "item": "earths_core:steel_plate"
+      },
+      "P": {
+        "item": "earths_core:fluid_pipe"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "W": {
+        "item": "earths_core:wellhead"
+      }
+    },
+    "result": {
+      "id": "earths_core:production_wellhead",
+      "count": 1
+    }
+  },
+  "project_dossier": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "PPP",
+      "LIL",
+      "PPP"
+    ],
+    "key": {
+      "P": {
+        "item": "minecraft:paper"
+      },
+      "L": {
+        "item": "minecraft:leather"
+      },
+      "I": {
+        "item": "earths_core:iron_plate"
+      }
+    },
+    "result": {
+      "id": "earths_core:project_dossier",
+      "count": 1
+    }
+  },
+  "pumpjack": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      " S ",
+      "SPS",
+      "CRC"
+    ],
+    "key": {
+      "S": {
+        "item": "earths_core:steel_ingot"
+      },
+      "P": {
+        "item": "minecraft:piston"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "result": {
+      "id": "earths_core:pumpjack",
+      "count": 1
+    }
+  },
+  "refine_bauxite_ore": {
+    "type": "earths_core:processing",
+    "machine": "refinery",
+    "ingredients": [
+      {
+        "item": "earths_core:bauxite_ore"
+      },
+      {
+        "item": "minecraft:coal"
+      }
+    ],
+    "result": {
+      "id": "earths_core:aluminum_ingot",
+      "count": 1
+    },
+    "energy": 120,
+    "time": 6,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "refine_bauxite_raw": {
+    "type": "earths_core:processing",
+    "machine": "refinery",
+    "ingredients": [
+      {
+        "item": "earths_core:bauxite_raw"
+      },
+      {
+        "item": "minecraft:coal"
+      }
+    ],
+    "result": {
+      "id": "earths_core:aluminum_ingot",
+      "count": 1
+    },
+    "energy": 120,
+    "time": 6,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "refine_deepslate_bauxite_ore": {
+    "type": "earths_core:processing",
+    "machine": "refinery",
+    "ingredients": [
+      {
+        "item": "earths_core:deepslate_bauxite_ore"
+      },
+      {
+        "item": "minecraft:coal"
+      }
+    ],
+    "result": {
+      "id": "earths_core:aluminum_ingot",
+      "count": 1
+    },
+    "energy": 120,
+    "time": 6,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "refinery": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "ICI",
+      "BFB",
+      "III"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "B": {
+        "item": "minecraft:bucket"
+      },
+      "F": {
+        "item": "minecraft:furnace"
+      }
+    },
+    "result": {
+      "id": "earths_core:refinery",
+      "count": 1
+    }
+  },
+  "reinforced_drill_bit": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      " A ",
+      "ABA",
+      " T "
+    ],
+    "key": {
+      "A": {
+        "item": "earths_core:pressure_alloy_ingot"
+      },
+      "B": {
+        "item": "earths_core:carbide_drill_bit"
+      },
+      "T": {
+        "tag": "c:ingots/tungsten"
+      }
+    },
+    "result": {
+      "id": "earths_core:reinforced_drill_bit",
+      "count": 1
+    }
+  },
+  "repair_kit": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      " P ",
+      "ILI",
+      " R "
+    ],
+    "key": {
+      "P": {
+        "item": "earths_core:steel_plate"
+      },
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "L": {
+        "item": "earths_core:lubricant_can"
+      },
+      "R": {
+        "item": "earths_core:steel_rod"
+      }
+    },
+    "result": {
+      "id": "earths_core:repair_kit",
+      "count": 2
+    }
+  },
+  "rover_dock": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "GCG",
+      "PBP",
+      "ISI"
+    ],
+    "key": {
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "C": {
+        "item": "earths_core:copper_plate"
+      },
+      "P": {
+        "item": "earths_core:steel_plate"
+      },
+      "B": {
+        "item": "earths_core:battery"
+      },
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "S": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "result": {
+      "id": "earths_core:rover_dock",
+      "count": 1
+    }
+  },
+  "rover_route_card": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      " CI",
+      " PR"
+    ],
+    "key": {
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "I": {
+        "item": "earths_core:iron_plate"
+      },
+      "P": {
+        "item": "minecraft:paper"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "result": {
+      "id": "earths_core:rover_route_card",
+      "count": 1
+    }
+  },
+  "schist": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "CC",
+      "CC"
+    ],
+    "key": {
+      "C": {
+        "item": "earths_core:schist_core"
+      }
+    },
+    "result": {
+      "id": "earths_core:schist",
+      "count": 1
+    }
+  },
+  "seismic_source": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "III",
+      "RPR",
+      "CCC"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "P": {
+        "item": "minecraft:piston"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "result": {
+      "id": "earths_core:seismic_source",
+      "count": 1
+    }
+  },
+  "seismometer": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "IRI",
+      "GCG",
+      "III"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "C": {
+        "item": "minecraft:compass"
+      }
+    },
+    "result": {
+      "id": "earths_core:seismometer",
+      "count": 1
+    }
+  },
+  "stainless_steel_alloy": {
+    "type": "earths_core:processing",
+    "machine": "alloy_furnace",
+    "ingredients": [
+      {
+        "item": "earths_core:steel_ingot"
+      },
+      {
+        "tag": "c:ingots/chromium"
+      }
+    ],
+    "result": {
+      "id": "earths_core:stainless_steel_ingot",
+      "count": 2
+    },
+    "energy": 160,
+    "time": 8,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "stainless_steel_plate": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:stainless_steel_ingot"
+      }
+    ],
+    "result": {
+      "id": "earths_core:stainless_steel_plate",
+      "count": 1
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "stainless_steel_rod": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:stainless_steel_plate"
+      }
+    ],
+    "result": {
+      "id": "earths_core:stainless_steel_rod",
+      "count": 2
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "steam_turbine": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "SRS",
+      "PFP",
+      "SCS"
+    ],
+    "key": {
+      "S": {
+        "item": "earths_core:steel_plate"
+      },
+      "R": {
+        "item": "earths_core:steel_rod"
+      },
+      "P": {
+        "item": "earths_core:fluid_pipe"
+      },
+      "F": {
+        "item": "earths_core:fuel_generator"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "result": {
+      "id": "earths_core:steam_turbine",
+      "count": 1
+    }
+  },
+  "steel_alloy": {
+    "type": "earths_core:processing",
+    "machine": "alloy_furnace",
+    "ingredients": [
+      {
+        "item": "minecraft:iron_ingot"
+      },
+      {
+        "item": "minecraft:coal"
+      }
+    ],
+    "result": {
+      "id": "earths_core:steel_ingot",
+      "count": 1
+    },
+    "energy": 160,
+    "time": 8,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "steel_plate": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:steel_ingot"
+      }
+    ],
+    "result": {
+      "id": "earths_core:steel_plate",
+      "count": 1
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "steel_rod": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:steel_plate"
+      }
+    ],
+    "result": {
+      "id": "earths_core:steel_rod",
+      "count": 2
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "stimulation_pump": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "SPS",
+      "AMA",
+      "SRS"
+    ],
+    "key": {
+      "S": {
+        "item": "earths_core:steel_ingot"
+      },
+      "P": {
+        "item": "minecraft:piston"
+      },
+      "A": {
+        "item": "earths_core:pressure_alloy_ingot"
+      },
+      "M": {
+        "item": "earths_core:mud_pump"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "result": {
+      "id": "earths_core:stimulation_pump",
+      "count": 1
+    }
+  },
+  "storage_tank": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "III",
+      "G G",
+      "III"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "G": {
+        "item": "minecraft:glass"
+      }
+    },
+    "result": {
+      "id": "earths_core:storage_tank",
+      "count": 1
+    }
+  },
+  "superconducting_coil": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "GMG",
+      "CSC",
+      "GMG"
+    ],
+    "key": {
+      "G": {
+        "item": "minecraft:gold_ingot"
+      },
+      "M": {
+        "tag": "c:ingots/molybdenum"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "S": {
+        "item": "earths_core:liquid_iron_nickel_core"
+      }
+    },
+    "result": {
+      "id": "earths_core:superconducting_coil",
+      "count": 2
+    }
+  },
+  "survey_station": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "GGG",
+      "RCR",
+      "III"
+    ],
+    "key": {
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "C": {
+        "item": "minecraft:compass"
+      },
+      "I": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "result": {
+      "id": "earths_core:survey_station",
+      "count": 1
+    }
+  },
+  "telemetry_linker": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "CR ",
+      " IG",
+      "  C"
+    ],
+    "key": {
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "I": {
+        "item": "earths_core:steel_plate"
+      },
+      "G": {
+        "item": "minecraft:glass"
+      }
+    },
+    "result": {
+      "id": "earths_core:telemetry_linker",
+      "count": 1
+    }
+  },
+  "thermal_casing": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "T T",
+      "TPT",
+      "T T"
+    ],
+    "key": {
+      "T": {
+        "item": "earths_core:thermal_composite"
+      },
+      "P": {
+        "item": "earths_core:pressure_casing"
+      }
+    },
+    "result": {
+      "id": "earths_core:thermal_casing",
+      "count": 32
+    }
+  },
+  "thermal_composite": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "PCM"
+    ],
+    "key": {
+      "P": {
+        "item": "earths_core:peridotite_core"
+      },
+      "C": {
+        "tag": "c:ingots/chromium"
+      },
+      "M": {
+        "tag": "c:ingots/molybdenum"
+      }
+    },
+    "result": {
+      "id": "earths_core:thermal_composite",
+      "count": 4
+    }
+  },
+  "thermal_drill_bit": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      " T ",
+      "TBT",
+      " T "
+    ],
+    "key": {
+      "T": {
+        "item": "earths_core:thermal_composite"
+      },
+      "B": {
+        "item": "earths_core:reinforced_drill_bit"
+      }
+    },
+    "result": {
+      "id": "earths_core:thermal_drill_bit",
+      "count": 1
+    }
+  },
+  "tin_blasting_from_deepslate": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:deepslate_cassiterite_ore"
+    },
+    "result": {
+      "id": "earths_core:tin_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "tin_blasting_from_ore": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:cassiterite_ore"
+    },
+    "result": {
+      "id": "earths_core:tin_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "tin_blasting_from_raw": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:cassiterite_raw"
+    },
+    "result": {
+      "id": "earths_core:tin_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "tin_plate": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:tin_ingot"
+      }
+    ],
+    "result": {
+      "id": "earths_core:tin_plate",
+      "count": 1
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "tin_rod": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:tin_plate"
+      }
+    ],
+    "result": {
+      "id": "earths_core:tin_rod",
+      "count": 2
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "tin_smelting_from_deepslate": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:deepslate_cassiterite_ore"
+    },
+    "result": {
+      "id": "earths_core:tin_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "tin_smelting_from_ore": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:cassiterite_ore"
+    },
+    "result": {
+      "id": "earths_core:tin_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "tin_smelting_from_raw": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:cassiterite_raw"
+    },
+    "result": {
+      "id": "earths_core:tin_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "top_drive": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "III",
+      "IPI",
+      "CRC"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "P": {
+        "item": "minecraft:piston"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "result": {
+      "id": "earths_core:top_drive",
+      "count": 1
+    }
+  },
+  "tungsten_blasting_from_deepslate": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:deepslate_wolframite_ore"
+    },
+    "result": {
+      "id": "earths_core:tungsten_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "tungsten_blasting_from_ore": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:wolframite_ore"
+    },
+    "result": {
+      "id": "earths_core:tungsten_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "tungsten_blasting_from_raw": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:wolframite_raw"
+    },
+    "result": {
+      "id": "earths_core:tungsten_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "tungsten_carbide": {
+    "type": "earths_core:processing",
+    "machine": "alloy_furnace",
+    "ingredients": [
+      {
+        "tag": "c:ingots/tungsten"
+      },
+      {
+        "item": "minecraft:coal"
+      }
+    ],
+    "result": {
+      "id": "earths_core:tungsten_carbide",
+      "count": 4
+    },
+    "energy": 220,
+    "time": 8,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "tungsten_plate": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:tungsten_ingot"
+      }
+    ],
+    "result": {
+      "id": "earths_core:tungsten_plate",
+      "count": 1
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "tungsten_rod": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:tungsten_plate"
+      }
+    ],
+    "result": {
+      "id": "earths_core:tungsten_rod",
+      "count": 2
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "tungsten_smelting_from_deepslate": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:deepslate_wolframite_ore"
+    },
+    "result": {
+      "id": "earths_core:tungsten_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "tungsten_smelting_from_ore": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:wolframite_ore"
+    },
+    "result": {
+      "id": "earths_core:tungsten_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "tungsten_smelting_from_raw": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:wolframite_raw"
+    },
+    "result": {
+      "id": "earths_core:tungsten_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "turbine_generator": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "ACA",
+      "PFP",
+      "ARA"
+    ],
+    "key": {
+      "A": {
+        "item": "earths_core:pressure_alloy_ingot"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "P": {
+        "item": "earths_core:fluid_pipe"
+      },
+      "F": {
+        "item": "earths_core:fuel_generator"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "result": {
+      "id": "earths_core:turbine_generator",
+      "count": 1
+    }
+  },
+  "well_logger": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "GCG",
+      "SRS",
+      "IBI"
+    ],
+    "key": {
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "C": {
+        "item": "earths_core:copper_plate"
+      },
+      "S": {
+        "item": "earths_core:steel_plate"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "I": {
+        "item": "earths_core:steel_rod"
+      },
+      "B": {
+        "item": "earths_core:battery"
+      }
+    },
+    "result": {
+      "id": "earths_core:well_logger",
+      "count": 1
+    }
+  },
+  "well_stabilizer": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "CRC",
+      "AWA",
+      "CRC"
+    ],
+    "key": {
+      "C": {
+        "item": "minecraft:copper_ingot"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "A": {
+        "item": "earths_core:pressure_alloy_ingot"
+      },
+      "W": {
+        "tag": "c:ingots/tungsten"
+      }
+    },
+    "result": {
+      "id": "earths_core:well_stabilizer",
+      "count": 1
+    }
+  },
+  "wellhead": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "III",
+      "ICI",
+      "III"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "result": {
+      "id": "earths_core:wellhead",
+      "count": 1
+    }
+  },
+  "zinc_blasting_from_deepslate": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:deepslate_sphalerite_ore"
+    },
+    "result": {
+      "id": "earths_core:zinc_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "zinc_blasting_from_ore": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:sphalerite_ore"
+    },
+    "result": {
+      "id": "earths_core:zinc_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "zinc_blasting_from_raw": {
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:sphalerite_raw"
+    },
+    "result": {
+      "id": "earths_core:zinc_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 100
+  },
+  "zinc_plate": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:zinc_ingot"
+      }
+    ],
+    "result": {
+      "id": "earths_core:zinc_plate",
+      "count": 1
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "zinc_rod": {
+    "type": "earths_core:processing",
+    "machine": "metal_worker",
+    "ingredients": [
+      {
+        "item": "earths_core:zinc_plate"
+      }
+    ],
+    "result": {
+      "id": "earths_core:zinc_rod",
+      "count": 2
+    },
+    "energy": 80,
+    "time": 3,
+    "temperature": 0,
+    "pressure": 0
+  },
+  "zinc_smelting_from_deepslate": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:deepslate_sphalerite_ore"
+    },
+    "result": {
+      "id": "earths_core:zinc_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "zinc_smelting_from_ore": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:sphalerite_ore"
+    },
+    "result": {
+      "id": "earths_core:zinc_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "zinc_smelting_from_raw": {
+    "type": "minecraft:smelting",
+    "category": "misc",
+    "ingredient": {
+      "item": "earths_core:sphalerite_raw"
+    },
+    "result": {
+      "id": "earths_core:zinc_ingot"
+    },
+    "experience": 0.7,
+    "cookingtime": 200
+  },
+  "completion_manifold": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "PBP",
+      "SMS",
+      "CRC"
+    ],
+    "key": {
+      "P": {
+        "item": "earths_core:steel_plate"
+      },
+      "B": {
+        "item": "earths_core:blowout_preventer"
+      },
+      "S": {
+        "item": "earths_core:steel_rod"
+      },
+      "M": {
+        "item": "earths_core:mud_pump"
+      },
+      "C": {
+        "item": "earths_core:copper_plate"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "result": {
+      "id": "earths_core:completion_manifold",
+      "count": 1
+    }
+  },
+  "core_submersible": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "ACA",
+      "BPB",
+      "AEA"
+    ],
+    "key": {
+      "A": {
+        "item": "earths_core:core_shield_alloy"
+      },
+      "C": {
+        "item": "earths_core:superconducting_coil"
+      },
+      "B": {
+        "item": "earths_core:battery"
+      },
+      "P": {
+        "item": "earths_core:electromagnetic_probe"
+      },
+      "E": {
+        "item": "earths_core:empty_can"
+      }
+    },
+    "result": {
+      "id": "earths_core:core_submersible",
+      "count": 1
+    }
+  },
+  "hpht_transition_assemblage": {
+    "type": "earths_core:processing",
+    "machine": "hpht_press",
+    "ingredients": [
+      {
+        "item": "earths_core:geological_report"
+      },
+      {
+        "item": "earths_core:thermal_composite"
+      }
+    ],
+    "result": {
+      "id": "earths_core:transition_assemblage",
+      "count": 4
+    },
+    "energy": 600,
+    "time": 12,
+    "temperature": 1750,
+    "pressure": 24000,
+    "field_analysis": true
+  },
+  "phase_insulation_liner": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "CTC",
+      "PAP",
+      "CTC"
+    ],
+    "key": {
+      "C": {
+        "item": "earths_core:transition_assemblage"
+      },
+      "T": {
+        "item": "earths_core:thermal_composite"
+      },
+      "P": {
+        "item": "earths_core:copper_plate"
+      },
+      "A": {
+        "item": "earths_core:phase_ceramic"
+      }
+    },
+    "result": {
+      "id": "earths_core:phase_insulation_liner",
+      "count": 2
+    }
+  },
+  "engineering_wrench": {
+    "type": "minecraft:crafting_shaped",
+    "category": "equipment",
+    "pattern": [
+      "I I",
+      " I ",
+      " C "
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "C": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "result": {
+      "id": "earths_core:engineering_wrench",
+      "count": 1
+    }
+  },
+  "core_miner": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "SCS",
+      "RMR",
+      "PDP"
+    ],
+    "key": {
+      "S": {
+        "item": "earths_core:steel_plate"
+      },
+      "C": {
+        "item": "earths_core:copper_plate"
+      },
+      "R": {
+        "item": "earths_core:steel_rod"
+      },
+      "M": {
+        "item": "earths_core:metal_worker"
+      },
+      "P": {
+        "item": "earths_core:iron_plate"
+      },
+      "D": {
+        "item": "earths_core:drill_bit"
+      }
+    },
+    "result": {
+      "id": "earths_core:core_miner",
+      "count": 1
+    }
+  }
+}

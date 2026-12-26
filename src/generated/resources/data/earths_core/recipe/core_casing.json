@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "earths_core:core_shield_alloy"
+    },
+    "C": {
+      "item": "earths_core:superconducting_coil"
+    },
+    "S": {
+      "item": "earths_core:mantle_casing"
+    }
+  },
+  "pattern": [
+    "ACA",
+    "CSC",
+    "ACA"
+  ],
+  "result": {
+    "count": 4,
+    "id": "earths_core:core_casing"
+  }
+}

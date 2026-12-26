@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "earths_core:blowout_preventer"
+    },
+    "C": {
+      "item": "earths_core:copper_plate"
+    },
+    "M": {
+      "item": "earths_core:mud_pump"
+    },
+    "P": {
+      "item": "earths_core:steel_plate"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "earths_core:steel_rod"
+    }
+  },
+  "pattern": [
+    "PBP",
+    "SMS",
+    "CRC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:completion_manifold"
+  }
+}

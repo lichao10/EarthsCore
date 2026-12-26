@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "earths_core:pressure_alloy_ingot"
+    },
+    "M": {
+      "item": "earths_core:mud_pump"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "earths_core:steel_ingot"
+    }
+  },
+  "pattern": [
+    "SPS",
+    "AMA",
+    "SRS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:stimulation_pump"
+  }
+}

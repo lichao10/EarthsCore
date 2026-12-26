@@ -1,0 +1,18 @@
+{
+  "type": "earths_core:processing",
+  "energy": 120,
+  "ingredients": [
+    {
+      "item": "earths_core:bauxite_ore"
+    },
+    {
+      "item": "minecraft:coal"
+    }
+  ],
+  "machine": "refinery",
+  "result": {
+    "count": 1,
+    "id": "earths_core:aluminum_ingot"
+  },
+  "time": 6
+}

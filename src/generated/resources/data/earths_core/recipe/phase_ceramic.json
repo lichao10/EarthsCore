@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": {
+      "item": "earths_core:ringwoodite_core"
+    },
+    "T": {
+      "item": "earths_core:thermal_composite"
+    }
+  },
+  "pattern": [
+    "RTR"
+  ],
+  "result": {
+    "count": 4,
+    "id": "earths_core:phase_ceramic"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "earths_core:processing",
+  "energy": 600,
+  "field_analysis": true,
+  "ingredients": [
+    {
+      "item": "earths_core:geological_report"
+    },
+    {
+      "item": "earths_core:thermal_composite"
+    }
+  ],
+  "machine": "hpht_press",
+  "pressure": 24000,
+  "result": {
+    "count": 4,
+    "id": "earths_core:transition_assemblage"
+  },
+  "temperature": 1750,
+  "time": 12
+}

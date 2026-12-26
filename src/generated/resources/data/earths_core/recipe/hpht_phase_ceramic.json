@@ -1,0 +1,20 @@
+{
+  "type": "earths_core:processing",
+  "energy": 1600,
+  "ingredients": [
+    {
+      "item": "earths_core:ringwoodite_core"
+    },
+    {
+      "item": "earths_core:thermal_composite"
+    }
+  ],
+  "machine": "hpht_press",
+  "pressure": 14000,
+  "result": {
+    "count": 8,
+    "id": "earths_core:phase_ceramic"
+  },
+  "temperature": 1450,
+  "time": 8
+}

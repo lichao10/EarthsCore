@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "I": {
+      "item": "earths_core:steel_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "earths_core:steel_rod"
+    }
+  },
+  "pattern": [
+    "GRG",
+    "SCS",
+    "III"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:gravimeter"
+  }
+}

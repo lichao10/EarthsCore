@@ -1,0 +1,2424 @@
+{
+  "earths_core:active_cooler": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/active_cooler",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/active_cooler",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/active_cooler",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/active_cooler",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/active_cooler",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/active_cooler",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/active_cooler",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/active_cooler",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:alloy_furnace": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/alloy_furnace",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/alloy_furnace",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/alloy_furnace",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/alloy_furnace",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/alloy_furnace",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/alloy_furnace",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/alloy_furnace",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/alloy_furnace",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:basalt": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/basalt"
+      }
+    }
+  },
+  "earths_core:battery": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/battery",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/battery",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/battery",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/battery",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/battery",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/battery",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/battery",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/battery",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:bauxite_ore": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/bauxite_ore"
+      }
+    }
+  },
+  "earths_core:blowout_preventer": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/blowout_preventer"
+      }
+    }
+  },
+  "earths_core:bridgmanite": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/bridgmanite"
+      }
+    }
+  },
+  "earths_core:cassiterite_ore": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/cassiterite_ore"
+      }
+    }
+  },
+  "earths_core:chromite_ore": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/chromite_ore"
+      }
+    }
+  },
+  "earths_core:cooling_tower": {
+    "variants": {
+      "facing=north,lit=false": {
+        "model": "earths_core:block/cooling_tower",
+        "y": 0
+      },
+      "facing=north,lit=true": {
+        "model": "earths_core:block/cooling_tower",
+        "y": 0
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/cooling_tower",
+        "y": 90
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/cooling_tower",
+        "y": 90
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/cooling_tower",
+        "y": 180
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/cooling_tower",
+        "y": 180
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/cooling_tower",
+        "y": 270
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/cooling_tower",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:cooling_unit": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/cooling_unit",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/cooling_unit",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/cooling_unit",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/cooling_unit",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/cooling_unit",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/cooling_unit",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/cooling_unit",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/cooling_unit",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:core_analyzer": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/core_analyzer",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/core_analyzer",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/core_analyzer",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/core_analyzer",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/core_analyzer",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/core_analyzer",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/core_analyzer",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/core_analyzer",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:core_melt": {
+    "variants": {
+      "": {
+        "model": "minecraft:block/lava"
+      }
+    }
+  },
+  "earths_core:core_pressure_hull": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/core_pressure_hull"
+      }
+    }
+  },
+  "earths_core:deep_cargo_port": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/deep_cargo_port",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/deep_cargo_port",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/deep_cargo_port",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/deep_cargo_port",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/deep_cargo_port",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/deep_cargo_port",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/deep_cargo_port",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/deep_cargo_port",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:deep_observatory": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/deep_observatory",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/deep_observatory",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/deep_observatory",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/deep_observatory",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/deep_observatory",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/deep_observatory",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/deep_observatory",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/deep_observatory",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:deep_relay": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/deep_relay",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/deep_relay",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/deep_relay",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/deep_relay",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/deep_relay",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/deep_relay",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/deep_relay",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/deep_relay",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:deepslate_bauxite_ore": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/deepslate_bauxite_ore"
+      }
+    }
+  },
+  "earths_core:deepslate_cassiterite_ore": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/deepslate_cassiterite_ore"
+      }
+    }
+  },
+  "earths_core:deepslate_chromite_ore": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/deepslate_chromite_ore"
+      }
+    }
+  },
+  "earths_core:deepslate_galena_ore": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/deepslate_galena_ore"
+      }
+    }
+  },
+  "earths_core:deepslate_molybdenite_ore": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/deepslate_molybdenite_ore"
+      }
+    }
+  },
+  "earths_core:deepslate_pentlandite_ore": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/deepslate_pentlandite_ore"
+      }
+    }
+  },
+  "earths_core:deepslate_sphalerite_ore": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/deepslate_sphalerite_ore"
+      }
+    }
+  },
+  "earths_core:deepslate_wolframite_ore": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/deepslate_wolframite_ore"
+      }
+    }
+  },
+  "earths_core:derrick": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/derrick"
+      }
+    }
+  },
+  "earths_core:descent_capsule": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/descent_capsule",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/descent_capsule",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/descent_capsule",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/descent_capsule",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/descent_capsule",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/descent_capsule",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/descent_capsule",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/descent_capsule",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:drill_controller": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/drill_controller",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/drill_controller",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/drill_controller",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/drill_controller",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/drill_controller",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/drill_controller",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/drill_controller",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/drill_controller",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:eclogite": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/eclogite"
+      }
+    }
+  },
+  "earths_core:electric_furnace": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/electric_furnace",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/electric_furnace",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/electric_furnace",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/electric_furnace",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/electric_furnace",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/electric_furnace",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/electric_furnace",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/electric_furnace",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:electromagnetic_surveyor": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/electromagnetic_surveyor",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/electromagnetic_surveyor",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/electromagnetic_surveyor",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/electromagnetic_surveyor",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/electromagnetic_surveyor",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/electromagnetic_surveyor",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/electromagnetic_surveyor",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/electromagnetic_surveyor",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:engineering_console": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/engineering_console",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/engineering_console",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/engineering_console",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/engineering_console",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/engineering_console",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/engineering_console",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/engineering_console",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/engineering_console",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:example_block": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/example_block"
+      }
+    }
+  },
+  "earths_core:fe_cable": {
+    "multipart": [
+      {
+        "apply": {
+          "model": "earths_core:block/fe_cable"
+        }
+      },
+      {
+        "when": {
+          "north": "true"
+        },
+        "apply": {
+          "model": "earths_core:block/fe_cable_north"
+        }
+      },
+      {
+        "when": {
+          "east": "true"
+        },
+        "apply": {
+          "model": "earths_core:block/fe_cable_east"
+        }
+      },
+      {
+        "when": {
+          "south": "true"
+        },
+        "apply": {
+          "model": "earths_core:block/fe_cable_south"
+        }
+      },
+      {
+        "when": {
+          "west": "true"
+        },
+        "apply": {
+          "model": "earths_core:block/fe_cable_west"
+        }
+      },
+      {
+        "when": {
+          "up": "true"
+        },
+        "apply": {
+          "model": "earths_core:block/fe_cable_up"
+        }
+      },
+      {
+        "when": {
+          "down": "true"
+        },
+        "apply": {
+          "model": "earths_core:block/fe_cable_down"
+        }
+      }
+    ]
+  },
+  "earths_core:ferropericlase": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/ferropericlase"
+      }
+    }
+  },
+  "earths_core:fluid_pipe": {
+    "multipart": [
+      {
+        "when": {
+          "observable": "true"
+        },
+        "apply": {
+          "model": "earths_core:block/fluid_pipe"
+        }
+      },
+      {
+        "when": {
+          "observable": "false"
+        },
+        "apply": {
+          "model": "earths_core:block/fluid_pipe_closed_core"
+        }
+      },
+      {
+        "when": {
+          "north": "false"
+        },
+        "apply": {
+          "model": "earths_core:block/fluid_pipe_cap_north"
+        }
+      },
+      {
+        "when": {
+          "north": "true",
+          "observable": "false"
+        },
+        "apply": {
+          "model": "earths_core:block/fluid_pipe_north"
+        }
+      },
+      {
+        "when": {
+          "north": "true",
+          "observable": "true"
+        },
+        "apply": {
+          "model": "earths_core:block/fluid_pipe_north_window"
+        }
+      },
+      {
+        "when": {
+          "south": "false"
+        },
+        "apply": {
+          "model": "earths_core:block/fluid_pipe_cap_south"
+        }
+      },
+      {
+        "when": {
+          "south": "true",
+          "observable": "false"
+        },
+        "apply": {
+          "model": "earths_core:block/fluid_pipe_south"
+        }
+      },
+      {
+        "when": {
+          "south": "true",
+          "observable": "true"
+        },
+        "apply": {
+          "model": "earths_core:block/fluid_pipe_south_window"
+        }
+      },
+      {
+        "when": {
+          "east": "false"
+        },
+        "apply": {
+          "model": "earths_core:block/fluid_pipe_cap_east"
+        }
+      },
+      {
+        "when": {
+          "east": "true",
+          "observable": "false"
+        },
+        "apply": {
+          "model": "earths_core:block/fluid_pipe_east"
+        }
+      },
+      {
+        "when": {
+          "east": "true",
+          "observable": "true"
+        },
+        "apply": {
+          "model": "earths_core:block/fluid_pipe_east_window"
+        }
+      },
+      {
+        "when": {
+          "west": "false"
+        },
+        "apply": {
+          "model": "earths_core:block/fluid_pipe_cap_west"
+        }
+      },
+      {
+        "when": {
+          "west": "true",
+          "observable": "false"
+        },
+        "apply": {
+          "model": "earths_core:block/fluid_pipe_west"
+        }
+      },
+      {
+        "when": {
+          "west": "true",
+          "observable": "true"
+        },
+        "apply": {
+          "model": "earths_core:block/fluid_pipe_west_window"
+        }
+      },
+      {
+        "when": {
+          "up": "false"
+        },
+        "apply": {
+          "model": "earths_core:block/fluid_pipe_cap_up"
+        }
+      },
+      {
+        "when": {
+          "up": "true",
+          "observable": "false"
+        },
+        "apply": {
+          "model": "earths_core:block/fluid_pipe_up"
+        }
+      },
+      {
+        "when": {
+          "up": "true",
+          "observable": "true"
+        },
+        "apply": {
+          "model": "earths_core:block/fluid_pipe_up_window"
+        }
+      },
+      {
+        "when": {
+          "down": "false"
+        },
+        "apply": {
+          "model": "earths_core:block/fluid_pipe_cap_down"
+        }
+      },
+      {
+        "when": {
+          "down": "true",
+          "observable": "false"
+        },
+        "apply": {
+          "model": "earths_core:block/fluid_pipe_down"
+        }
+      },
+      {
+        "when": {
+          "down": "true",
+          "observable": "true"
+        },
+        "apply": {
+          "model": "earths_core:block/fluid_pipe_down_window"
+        }
+      }
+    ]
+  },
+  "earths_core:fuel_generator": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/fuel_generator",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/fuel_generator",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/fuel_generator",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/fuel_generator",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/fuel_generator",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/fuel_generator",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/fuel_generator",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/fuel_generator",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:gabbro": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/gabbro"
+      }
+    }
+  },
+  "earths_core:galena_ore": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/galena_ore"
+      }
+    }
+  },
+  "earths_core:gas_separator": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/gas_separator",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/gas_separator",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/gas_separator",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/gas_separator",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/gas_separator",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/gas_separator",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/gas_separator",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/gas_separator",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:geological_terminal": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/geological_terminal",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/geological_terminal",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/geological_terminal",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/geological_terminal",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/geological_terminal",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/geological_terminal",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/geological_terminal",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/geological_terminal",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:geophysical_scanner": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/geophysical_scanner",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/geophysical_scanner",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/geophysical_scanner",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/geophysical_scanner",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/geophysical_scanner",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/geophysical_scanner",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/geophysical_scanner",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/geophysical_scanner",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:geothermal_generator": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/geothermal_generator",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/geothermal_generator",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/geothermal_generator",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/geothermal_generator",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/geothermal_generator",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/geothermal_generator",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/geothermal_generator",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/geothermal_generator",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:gneiss": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/gneiss"
+      }
+    }
+  },
+  "earths_core:granulite": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/granulite"
+      }
+    }
+  },
+  "earths_core:gravimeter": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/gravimeter",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/gravimeter",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/gravimeter",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/gravimeter",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/gravimeter",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/gravimeter",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/gravimeter",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/gravimeter",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:habitat_controller": {
+    "variants": {
+      "facing=north,lit=false": {
+        "model": "earths_core:block/habitat_controller",
+        "y": 0
+      },
+      "facing=north,lit=true": {
+        "model": "earths_core:block/habitat_controller",
+        "y": 0
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/habitat_controller",
+        "y": 90
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/habitat_controller",
+        "y": 90
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/habitat_controller",
+        "y": 180
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/habitat_controller",
+        "y": 180
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/habitat_controller",
+        "y": 270
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/habitat_controller",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:heat_exchanger": {
+    "variants": {
+      "facing=north,lit=false": {
+        "model": "earths_core:block/heat_exchanger",
+        "y": 0
+      },
+      "facing=north,lit=true": {
+        "model": "earths_core:block/heat_exchanger",
+        "y": 0
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/heat_exchanger",
+        "y": 90
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/heat_exchanger",
+        "y": 90
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/heat_exchanger",
+        "y": 180
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/heat_exchanger",
+        "y": 180
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/heat_exchanger",
+        "y": 270
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/heat_exchanger",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:hpht_press": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/hpht_press",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/hpht_press",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/hpht_press",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/hpht_press",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/hpht_press",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/hpht_press",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/hpht_press",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/hpht_press",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:injection_wellhead": {
+    "variants": {
+      "facing=north,lit=false": {
+        "model": "earths_core:block/injection_wellhead",
+        "y": 0
+      },
+      "facing=north,lit=true": {
+        "model": "earths_core:block/injection_wellhead",
+        "y": 0
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/injection_wellhead",
+        "y": 90
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/injection_wellhead",
+        "y": 90
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/injection_wellhead",
+        "y": 180
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/injection_wellhead",
+        "y": 180
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/injection_wellhead",
+        "y": 270
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/injection_wellhead",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:iron_nickel": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/iron_nickel"
+      }
+    }
+  },
+  "earths_core:item_pipe": {
+    "multipart": [
+      {
+        "apply": {
+          "model": "earths_core:block/item_pipe"
+        }
+      },
+      {
+        "when": {
+          "north": "true"
+        },
+        "apply": {
+          "model": "earths_core:block/item_pipe_north"
+        }
+      },
+      {
+        "when": {
+          "east": "true"
+        },
+        "apply": {
+          "model": "earths_core:block/item_pipe_east"
+        }
+      },
+      {
+        "when": {
+          "south": "true"
+        },
+        "apply": {
+          "model": "earths_core:block/item_pipe_south"
+        }
+      },
+      {
+        "when": {
+          "west": "true"
+        },
+        "apply": {
+          "model": "earths_core:block/item_pipe_west"
+        }
+      },
+      {
+        "when": {
+          "up": "true"
+        },
+        "apply": {
+          "model": "earths_core:block/item_pipe_up"
+        }
+      },
+      {
+        "when": {
+          "down": "true"
+        },
+        "apply": {
+          "model": "earths_core:block/item_pipe_down"
+        }
+      }
+    ]
+  },
+  "earths_core:life_support_station": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/life_support_station",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/life_support_station",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/life_support_station",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/life_support_station",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/life_support_station",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/life_support_station",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/life_support_station",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/life_support_station",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:magnetometer": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/magnetometer",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/magnetometer",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/magnetometer",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/magnetometer",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/magnetometer",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/magnetometer",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/magnetometer",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/magnetometer",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:mantle_pressure_hull": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/mantle_pressure_hull"
+      }
+    }
+  },
+  "earths_core:metal_worker": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/metal_worker",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/metal_worker",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/metal_worker",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/metal_worker",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/metal_worker",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/metal_worker",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/metal_worker",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/metal_worker",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:mission_control": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/mission_control",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/mission_control",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/mission_control",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/mission_control",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/mission_control",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/mission_control",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/mission_control",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/mission_control",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:molybdenite_ore": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/molybdenite_ore"
+      }
+    }
+  },
+  "earths_core:mud_pump": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/mud_pump",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/mud_pump",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/mud_pump",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/mud_pump",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/mud_pump",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/mud_pump",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/mud_pump",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/mud_pump",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:pentlandite_ore": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/pentlandite_ore"
+      }
+    }
+  },
+  "earths_core:peridotite": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/peridotite"
+      }
+    }
+  },
+  "earths_core:plasma_drive": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/plasma_drive",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/plasma_drive",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/plasma_drive",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/plasma_drive",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/plasma_drive",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/plasma_drive",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/plasma_drive",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/plasma_drive",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:post_perovskite": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/post_perovskite"
+      }
+    }
+  },
+  "earths_core:pressure_feedthrough": {
+    "variants": {
+      "facing=north,lit=false": {
+        "model": "earths_core:block/pressure_feedthrough",
+        "y": 0
+      },
+      "facing=north,lit=true": {
+        "model": "earths_core:block/pressure_feedthrough",
+        "y": 0
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/pressure_feedthrough",
+        "y": 90
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/pressure_feedthrough",
+        "y": 90
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/pressure_feedthrough",
+        "y": 180
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/pressure_feedthrough",
+        "y": 180
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/pressure_feedthrough",
+        "y": 270
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/pressure_feedthrough",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:pressure_hatch": {
+    "variants": {
+      "facing=north,half=lower,hinge=left,open=false": {
+        "model": "earths_core:block/pressure_hatch_lower",
+        "y": 0
+      },
+      "facing=north,half=lower,hinge=left,open=true": {
+        "model": "earths_core:block/pressure_hatch_lower",
+        "y": 90
+      },
+      "facing=north,half=lower,hinge=right,open=false": {
+        "model": "earths_core:block/pressure_hatch_lower",
+        "y": 0
+      },
+      "facing=north,half=lower,hinge=right,open=true": {
+        "model": "earths_core:block/pressure_hatch_lower",
+        "y": 270
+      },
+      "facing=north,half=upper,hinge=left,open=false": {
+        "model": "earths_core:block/pressure_hatch_upper",
+        "y": 0
+      },
+      "facing=north,half=upper,hinge=left,open=true": {
+        "model": "earths_core:block/pressure_hatch_upper",
+        "y": 90
+      },
+      "facing=north,half=upper,hinge=right,open=false": {
+        "model": "earths_core:block/pressure_hatch_upper",
+        "y": 0
+      },
+      "facing=north,half=upper,hinge=right,open=true": {
+        "model": "earths_core:block/pressure_hatch_upper",
+        "y": 270
+      },
+      "facing=east,half=lower,hinge=left,open=false": {
+        "model": "earths_core:block/pressure_hatch_lower",
+        "y": 90
+      },
+      "facing=east,half=lower,hinge=left,open=true": {
+        "model": "earths_core:block/pressure_hatch_lower",
+        "y": 180
+      },
+      "facing=east,half=lower,hinge=right,open=false": {
+        "model": "earths_core:block/pressure_hatch_lower",
+        "y": 90
+      },
+      "facing=east,half=lower,hinge=right,open=true": {
+        "model": "earths_core:block/pressure_hatch_lower",
+        "y": 0
+      },
+      "facing=east,half=upper,hinge=left,open=false": {
+        "model": "earths_core:block/pressure_hatch_upper",
+        "y": 90
+      },
+      "facing=east,half=upper,hinge=left,open=true": {
+        "model": "earths_core:block/pressure_hatch_upper",
+        "y": 180
+      },
+      "facing=east,half=upper,hinge=right,open=false": {
+        "model": "earths_core:block/pressure_hatch_upper",
+        "y": 90
+      },
+      "facing=east,half=upper,hinge=right,open=true": {
+        "model": "earths_core:block/pressure_hatch_upper",
+        "y": 0
+      },
+      "facing=south,half=lower,hinge=left,open=false": {
+        "model": "earths_core:block/pressure_hatch_lower",
+        "y": 180
+      },
+      "facing=south,half=lower,hinge=left,open=true": {
+        "model": "earths_core:block/pressure_hatch_lower",
+        "y": 270
+      },
+      "facing=south,half=lower,hinge=right,open=false": {
+        "model": "earths_core:block/pressure_hatch_lower",
+        "y": 180
+      },
+      "facing=south,half=lower,hinge=right,open=true": {
+        "model": "earths_core:block/pressure_hatch_lower",
+        "y": 90
+      },
+      "facing=south,half=upper,hinge=left,open=false": {
+        "model": "earths_core:block/pressure_hatch_upper",
+        "y": 180
+      },
+      "facing=south,half=upper,hinge=left,open=true": {
+        "model": "earths_core:block/pressure_hatch_upper",
+        "y": 270
+      },
+      "facing=south,half=upper,hinge=right,open=false": {
+        "model": "earths_core:block/pressure_hatch_upper",
+        "y": 180
+      },
+      "facing=south,half=upper,hinge=right,open=true": {
+        "model": "earths_core:block/pressure_hatch_upper",
+        "y": 90
+      },
+      "facing=west,half=lower,hinge=left,open=false": {
+        "model": "earths_core:block/pressure_hatch_lower",
+        "y": 270
+      },
+      "facing=west,half=lower,hinge=left,open=true": {
+        "model": "earths_core:block/pressure_hatch_lower",
+        "y": 0
+      },
+      "facing=west,half=lower,hinge=right,open=false": {
+        "model": "earths_core:block/pressure_hatch_lower",
+        "y": 270
+      },
+      "facing=west,half=lower,hinge=right,open=true": {
+        "model": "earths_core:block/pressure_hatch_lower",
+        "y": 180
+      },
+      "facing=west,half=upper,hinge=left,open=false": {
+        "model": "earths_core:block/pressure_hatch_upper",
+        "y": 270
+      },
+      "facing=west,half=upper,hinge=left,open=true": {
+        "model": "earths_core:block/pressure_hatch_upper",
+        "y": 0
+      },
+      "facing=west,half=upper,hinge=right,open=false": {
+        "model": "earths_core:block/pressure_hatch_upper",
+        "y": 270
+      },
+      "facing=west,half=upper,hinge=right,open=true": {
+        "model": "earths_core:block/pressure_hatch_upper",
+        "y": 180
+      }
+    }
+  },
+  "earths_core:pressure_window": {
+    "variants": {
+      "facing=north": {
+        "model": "earths_core:block/pressure_window"
+      },
+      "facing=east": {
+        "model": "earths_core:block/pressure_window",
+        "y": 90
+      },
+      "facing=south": {
+        "model": "earths_core:block/pressure_window",
+        "y": 180
+      },
+      "facing=west": {
+        "model": "earths_core:block/pressure_window",
+        "y": 270
+      },
+      "facing=up": {
+        "model": "earths_core:block/pressure_window",
+        "x": 270
+      },
+      "facing=down": {
+        "model": "earths_core:block/pressure_window",
+        "x": 90
+      }
+    }
+  },
+  "earths_core:probe_launcher": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/probe_launcher",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/probe_launcher",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/probe_launcher",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/probe_launcher",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/probe_launcher",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/probe_launcher",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/probe_launcher",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/probe_launcher",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:production_wellhead": {
+    "variants": {
+      "facing=north,lit=false": {
+        "model": "earths_core:block/production_wellhead",
+        "y": 0
+      },
+      "facing=north,lit=true": {
+        "model": "earths_core:block/production_wellhead",
+        "y": 0
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/production_wellhead",
+        "y": 90
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/production_wellhead",
+        "y": 90
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/production_wellhead",
+        "y": 180
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/production_wellhead",
+        "y": 180
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/production_wellhead",
+        "y": 270
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/production_wellhead",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:pumpjack": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/pumpjack_base",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/pumpjack_base",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/pumpjack_base",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/pumpjack_base",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/pumpjack_base",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/pumpjack_base",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/pumpjack_base",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/pumpjack_base",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:refinery": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/refinery",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/refinery",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/refinery",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/refinery",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/refinery",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/refinery",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/refinery",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/refinery",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:ringwoodite": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/ringwoodite"
+      }
+    }
+  },
+  "earths_core:rover_dock": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/rover_dock",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/rover_dock",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/rover_dock",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/rover_dock",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/rover_dock",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/rover_dock",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/rover_dock",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/rover_dock",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:schist": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/schist"
+      }
+    }
+  },
+  "earths_core:seismic_source": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/seismic_source",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/seismic_source",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/seismic_source",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/seismic_source",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/seismic_source",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/seismic_source",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/seismic_source",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/seismic_source",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:seismometer": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/seismometer",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/seismometer",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/seismometer",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/seismometer",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/seismometer",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/seismometer",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/seismometer",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/seismometer",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:sphalerite_ore": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/sphalerite_ore"
+      }
+    }
+  },
+  "earths_core:steam_turbine": {
+    "variants": {
+      "facing=north,lit=false": {
+        "model": "earths_core:block/steam_turbine",
+        "y": 0
+      },
+      "facing=north,lit=true": {
+        "model": "earths_core:block/steam_turbine",
+        "y": 0
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/steam_turbine",
+        "y": 90
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/steam_turbine",
+        "y": 90
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/steam_turbine",
+        "y": 180
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/steam_turbine",
+        "y": 180
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/steam_turbine",
+        "y": 270
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/steam_turbine",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:stimulation_pump": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/stimulation_pump",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/stimulation_pump",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/stimulation_pump",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/stimulation_pump",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/stimulation_pump",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/stimulation_pump",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/stimulation_pump",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/stimulation_pump",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:storage_tank": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/storage_tank",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/storage_tank",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/storage_tank",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/storage_tank",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/storage_tank",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/storage_tank",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/storage_tank",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/storage_tank",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:survey_station": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/survey_station",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/survey_station",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/survey_station",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/survey_station",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/survey_station",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/survey_station",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/survey_station",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/survey_station",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:top_drive": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/top_drive"
+      }
+    }
+  },
+  "earths_core:turbine_generator": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/turbine_generator",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/turbine_generator",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/turbine_generator",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/turbine_generator",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/turbine_generator",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/turbine_generator",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/turbine_generator",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/turbine_generator",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:well_logger": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/well_logger",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/well_logger",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/well_logger",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/well_logger",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/well_logger",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/well_logger",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/well_logger",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/well_logger",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:well_stabilizer": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/well_stabilizer",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/well_stabilizer",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/well_stabilizer",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/well_stabilizer",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/well_stabilizer",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/well_stabilizer",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/well_stabilizer",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/well_stabilizer",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:wellhead": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/wellhead",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/wellhead",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/wellhead",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/wellhead",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/wellhead",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/wellhead",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/wellhead",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/wellhead",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:wolframite_ore": {
+    "variants": {
+      "": {
+        "model": "earths_core:block/wolframite_ore"
+      }
+    }
+  },
+  "earths_core:completion_manifold": {
+    "variants": {
+      "facing=north,lit=false": {
+        "model": "earths_core:block/completion_manifold",
+        "y": 0
+      },
+      "facing=north,lit=true": {
+        "model": "earths_core:block/completion_manifold",
+        "y": 0
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/completion_manifold",
+        "y": 90
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/completion_manifold",
+        "y": 90
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/completion_manifold",
+        "y": 180
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/completion_manifold",
+        "y": 180
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/completion_manifold",
+        "y": 270
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/completion_manifold",
+        "y": 270
+      }
+    }
+  },
+  "earths_core:core_miner": {
+    "variants": {
+      "facing=north,lit=true": {
+        "model": "earths_core:block/core_miner",
+        "y": 0
+      },
+      "facing=north,lit=false": {
+        "model": "earths_core:block/core_miner",
+        "y": 0
+      },
+      "facing=east,lit=true": {
+        "model": "earths_core:block/core_miner",
+        "y": 90
+      },
+      "facing=east,lit=false": {
+        "model": "earths_core:block/core_miner",
+        "y": 90
+      },
+      "facing=south,lit=true": {
+        "model": "earths_core:block/core_miner",
+        "y": 180
+      },
+      "facing=south,lit=false": {
+        "model": "earths_core:block/core_miner",
+        "y": 180
+      },
+      "facing=west,lit=true": {
+        "model": "earths_core:block/core_miner",
+        "y": 270
+      },
+      "facing=west,lit=false": {
+        "model": "earths_core:block/core_miner",
+        "y": 270
+      }
+    }
+  }
+}

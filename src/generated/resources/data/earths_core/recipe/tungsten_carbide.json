@@ -1,0 +1,18 @@
+{
+  "type": "earths_core:processing",
+  "energy": 220,
+  "ingredients": [
+    {
+      "tag": "c:ingots/tungsten"
+    },
+    {
+      "item": "minecraft:coal"
+    }
+  ],
+  "machine": "alloy_furnace",
+  "result": {
+    "count": 4,
+    "id": "earths_core:tungsten_carbide"
+  },
+  "time": 8
+}

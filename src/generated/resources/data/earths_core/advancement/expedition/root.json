@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "certified": {
+      "conditions": {
+        "items": [
+          {
+            "items": "earths_core:field_guide"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+    "description": {
+      "translate": "advancement.earths_core.root.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "earths_core:field_guide"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancement.earths_core.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "certified"
+    ]
+  ]
+}

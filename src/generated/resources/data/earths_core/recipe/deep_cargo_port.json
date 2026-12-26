@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "earths_core:battery"
+    },
+    "C": {
+      "item": "earths_core:copper_plate"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "P": {
+      "item": "earths_core:pressure_feedthrough"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "earths_core:steel_plate"
+    }
+  },
+  "pattern": [
+    "SCS",
+    "PBP",
+    "IRI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:deep_cargo_port"
+  }
+}

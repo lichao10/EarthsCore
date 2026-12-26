@@ -1,0 +1,20 @@
+{
+  "type": "earths_core:processing",
+  "energy": 2400,
+  "ingredients": [
+    {
+      "item": "earths_core:bridgmanite_core"
+    },
+    {
+      "item": "earths_core:phase_ceramic"
+    }
+  ],
+  "machine": "hpht_press",
+  "pressure": 24000,
+  "result": {
+    "count": 8,
+    "id": "earths_core:core_shield_alloy"
+  },
+  "temperature": 1750,
+  "time": 10
+}

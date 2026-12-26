@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "item": "earths_core:mud_pump"
+    },
+    "P": {
+      "item": "earths_core:fluid_pipe"
+    },
+    "S": {
+      "item": "earths_core:steel_plate"
+    },
+    "W": {
+      "item": "earths_core:wellhead"
+    }
+  },
+  "pattern": [
+    "SPS",
+    "MWM",
+    "SPS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:injection_wellhead"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "parent": "earths_core:expedition/mantle_engineering",
+  "criteria": {
+    "certified": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.earths_core.inner_core_expedition.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "earths_core:descent_capsule"
+    },
+    "title": {
+      "translate": "advancement.earths_core.inner_core_expedition.title"
+    }
+  },
+  "requirements": [
+    [
+      "certified"
+    ]
+  ]
+}

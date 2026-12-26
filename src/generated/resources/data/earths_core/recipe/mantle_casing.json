@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "earths_core:core_shield_alloy"
+    },
+    "P": {
+      "item": "earths_core:phase_ceramic"
+    },
+    "S": {
+      "item": "earths_core:thermal_casing"
+    }
+  },
+  "pattern": [
+    "PAP",
+    "ASA",
+    "PAP"
+  ],
+  "result": {
+    "count": 4,
+    "id": "earths_core:mantle_casing"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "earths_core:battery"
+    },
+    "C": {
+      "item": "earths_core:copper_plate"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "I": {
+      "item": "earths_core:steel_rod"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "earths_core:steel_plate"
+    }
+  },
+  "pattern": [
+    "GCG",
+    "SRS",
+    "IBI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:well_logger"
+  }
+}

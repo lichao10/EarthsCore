@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "earths_core:pressure_alloy_ingot"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "F": {
+      "item": "earths_core:fuel_generator"
+    },
+    "P": {
+      "item": "earths_core:fluid_pipe"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "ACA",
+    "PFP",
+    "ARA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:turbine_generator"
+  }
+}

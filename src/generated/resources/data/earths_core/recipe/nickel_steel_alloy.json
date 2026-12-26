@@ -1,0 +1,18 @@
+{
+  "type": "earths_core:processing",
+  "energy": 160,
+  "ingredients": [
+    {
+      "item": "earths_core:steel_ingot"
+    },
+    {
+      "tag": "c:ingots/nickel"
+    }
+  ],
+  "machine": "alloy_furnace",
+  "result": {
+    "count": 2,
+    "id": "earths_core:nickel_steel_ingot"
+  },
+  "time": 8
+}

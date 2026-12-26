@@ -1,0 +1,50 @@
+{
+  "earths_core:inner_core": {
+    "type": "earths_core:inner_core",
+    "generator": {
+      "type": "earths_core:deep_slice",
+      "layer": "inner_core",
+      "geology_version": 2,
+      "biome_source": {
+        "type": "minecraft:fixed",
+        "biome": "earths_core:inner_core"
+      }
+    }
+  },
+  "earths_core:lower_mantle": {
+    "type": "earths_core:lower_mantle",
+    "generator": {
+      "type": "earths_core:deep_slice",
+      "layer": "lower_mantle",
+      "geology_version": 2,
+      "biome_source": {
+        "type": "minecraft:fixed",
+        "biome": "earths_core:lower_mantle"
+      }
+    }
+  },
+  "earths_core:mantle": {
+    "type": "earths_core:mantle",
+    "generator": {
+      "type": "earths_core:deep_slice",
+      "layer": "mantle",
+      "geology_version": 2,
+      "biome_source": {
+        "type": "minecraft:fixed",
+        "biome": "earths_core:mantle"
+      }
+    }
+  },
+  "earths_core:outer_core": {
+    "type": "earths_core:outer_core",
+    "generator": {
+      "type": "earths_core:deep_slice",
+      "layer": "outer_core",
+      "geology_version": 2,
+      "biome_source": {
+        "type": "minecraft:fixed",
+        "biome": "earths_core:outer_core"
+      }
+    }
+  }
+}

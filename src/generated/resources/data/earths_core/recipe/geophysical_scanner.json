@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "earths_core:pressure_alloy_ingot"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "earths_core:seismometer"
+    }
+  },
+  "pattern": [
+    "GRG",
+    "ASA",
+    "CCC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:geophysical_scanner"
+  }
+}

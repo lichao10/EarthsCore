@@ -1,0 +1,114 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.144'
+    id 'idea'
+}
+
+version = mod_version
+group = mod_group_id
+base { archivesName = mod_id }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+sourceSets.main.resources {
+    srcDir 'src/generated/resources'
+    exclude '**/*.bbmodel', '.cache/**', '**/.cache/**', 'reports/**'
+}
+
+repositories {
+    exclusiveContent {
+        forRepository { maven { url = 'https://repo.sleeping.town/' } }
+        filter { includeGroup 'dev.emi' }
+    }
+    exclusiveContent {
+        forRepository { maven { url = 'https://maven.blamejared.com/' } }
+        filter { includeGroup 'mezz.jei'; includeGroup 'net.mezzdev.config' }
+    }
+}
+
+dependencies {
+    compileOnly 'dev.emi:emi-neoforge:1.1.24+1.21.1:api'
+    compileOnly 'mezz.jei:jei-1.21.1-neoforge-api:19.69.0.457'
+}
+
+neoForge {
+    version = project.neo_version
+    parchment {
+        mappingsVersion = project.parchment_mappings_version
+        minecraftVersion = project.parchment_minecraft_version
+    }
+    runs {
+        client {
+            client()
+            gameDirectory = file('run/client')
+            systemProperty 'neoforge.enableGameTest', 'false'
+        }
+        server {
+            server()
+            gameDirectory = file('run/server')
+            programArguments.add '--nogui'
+            systemProperty 'neoforge.enableGameTest', 'false'
+        }
+        data {
+            data()
+            gameDirectory = file('run/data')
+            systemProperty 'earths_core.datagenDefinitions', file('src/datagen/definitions').absolutePath
+            programArguments.addAll '--mod', project.mod_id, '--all', '--output', file('src/generated/resources').absolutePath, '--existing', file('src/main/resources').absolutePath
+        }
+        configureEach { logLevel = org.slf4j.event.Level.INFO }
+    }
+    mods {
+        "${mod_id}" { sourceSet sourceSets.main }
+    }
+}
+
+var generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {
+    var properties = [minecraft_version:minecraft_version, minecraft_version_range:minecraft_version_range,
+        neo_version:neo_version, loader_version_range:loader_version_range,
+        mod_id:mod_id, mod_name:mod_name, mod_license:mod_license, mod_version:mod_version]
+    inputs.properties properties
+    expand properties
+    from 'src/main/templates'
+    into 'build/generated/sources/modMetadata'
+}
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.named('jar', Jar).configure {
+    from(files('LICENSE', 'TEMPLATE_LICENSE.txt')) { into 'META-INF' }
+    exclude 'com/liulichaoxi/earthscore/datagen/**'
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+
+def releaseArtifact = layout.projectDirectory.file("dist/${mod_id}-${mod_version}.jar").asFile
+tasks.register('releaseJar', Copy) {
+    dependsOn tasks.named('build')
+    outputs.file(new File(releaseArtifact.parentFile, releaseArtifact.name + '.sha256'))
+    from tasks.named('jar')
+    into layout.projectDirectory.dir('dist')
+    doLast {
+        def artifact = releaseArtifact
+        def digest = java.util.HexFormat.of().formatHex(java.security.MessageDigest.getInstance('SHA-256').digest(artifact.bytes))
+        new File(artifact.parentFile, artifact.name + '.sha256').setText(digest + '  ' + artifact.name + '\n', 'UTF-8')
+        logger.lifecycle("Release: ${artifact.absolutePath}")
+    }
+}
+
+idea { module { downloadSources = true; downloadJavadoc = true } }
+
+def playVersion = mod_version.toString().replace("-" + minecraft_version, "")
+tasks.register('playtestZip', Zip) {
+    dependsOn tasks.named('releaseJar')
+    archiveFileName = mod_id + '-' + playVersion + '-playtest.zip'
+    destinationDirectory = layout.projectDirectory.dir('dist')
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    from(tasks.named('jar')) { into 'mods' }
+    from('LICENSE', 'TEMPLATE_LICENSE.txt')
+    from('docs/开始游玩.md')
+    from('docs') {
+        into '说明书'
+        include 'USER_MANUAL.md', 'CONFIGURATION.md', 'MATERIALS.md', 'BALANCE.md', 'SAVE_FORMAT.md', 'GEOLOGY_MODEL.md', 'RELEASE_NOTES.md', 'illustrations/*.png'
+    }
+}

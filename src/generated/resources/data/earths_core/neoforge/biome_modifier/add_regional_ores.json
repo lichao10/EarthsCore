@@ -1,0 +1,15 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "earths_core:bauxite_regional",
+    "earths_core:cassiterite_regional",
+    "earths_core:galena_regional",
+    "earths_core:sphalerite_regional",
+    "earths_core:pentlandite_regional",
+    "earths_core:chromite_regional",
+    "earths_core:wolframite_regional",
+    "earths_core:molybdenite_regional"
+  ],
+  "step": "underground_ores"
+}

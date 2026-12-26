@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "earths_core:iron_plate"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "P": {
+      "item": "minecraft:paper"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "LIL",
+    "PPP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:project_dossier"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "M": {
+      "tag": "c:ingots/molybdenum"
+    },
+    "S": {
+      "item": "earths_core:liquid_iron_nickel_core"
+    }
+  },
+  "pattern": [
+    "GMG",
+    "CSC",
+    "GMG"
+  ],
+  "result": {
+    "count": 2,
+    "id": "earths_core:superconducting_coil"
+  }
+}

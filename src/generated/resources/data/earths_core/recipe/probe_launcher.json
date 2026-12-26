@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "earths_core:phase_ceramic"
+    },
+    "C": {
+      "item": "earths_core:core_shield_alloy"
+    },
+    "I": {
+      "item": "earths_core:steel_ingot"
+    },
+    "P": {
+      "item": "earths_core:plasma_drive"
+    },
+    "S": {
+      "item": "earths_core:superconducting_coil"
+    }
+  },
+  "pattern": [
+    "SCS",
+    "APA",
+    "III"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:probe_launcher"
+  }
+}

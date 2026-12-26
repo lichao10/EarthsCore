@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "earths_core:pressure_alloy_ingot"
+    },
+    "B": {
+      "item": "minecraft:bucket"
+    },
+    "C": {
+      "item": "earths_core:engineering_console"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "T": {
+      "item": "earths_core:thermal_composite"
+    }
+  },
+  "pattern": [
+    "AGA",
+    "TCT",
+    "ABA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:descent_capsule"
+  }
+}

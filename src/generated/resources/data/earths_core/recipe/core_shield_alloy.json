@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "earths_core:bridgmanite_core"
+    },
+    "P": {
+      "item": "earths_core:phase_ceramic"
+    },
+    "T": {
+      "tag": "c:ingots/tungsten"
+    }
+  },
+  "pattern": [
+    "PBT"
+  ],
+  "result": {
+    "count": 4,
+    "id": "earths_core:core_shield_alloy"
+  }
+}

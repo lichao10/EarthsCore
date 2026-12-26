@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "earths_core:mantle_casing"
+    },
+    "P": {
+      "item": "earths_core:nickel_steel_plate"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "PCP",
+    "PPP"
+  ],
+  "result": {
+    "count": 8,
+    "id": "earths_core:mantle_pressure_hull"
+  }
+}

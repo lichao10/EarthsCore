@@ -1,0 +1,18 @@
+{
+  "type": "earths_core:processing",
+  "energy": 100,
+  "ingredients": [
+    {
+      "item": "earths_core:oil_can"
+    },
+    {
+      "item": "minecraft:coal"
+    }
+  ],
+  "machine": "refinery",
+  "result": {
+    "count": 4,
+    "id": "earths_core:lubricant_can"
+  },
+  "time": 4
+}

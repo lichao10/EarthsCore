@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "earths_core:drill_bit"
+    },
+    "T": {
+      "item": "earths_core:tungsten_carbide"
+    }
+  },
+  "pattern": [
+    " T ",
+    "TBT",
+    " T "
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:carbide_drill_bit"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "values": [
+    "earths_core:bauxite_ore",
+    "earths_core:deepslate_bauxite_ore",
+    "earths_core:cassiterite_ore",
+    "earths_core:deepslate_cassiterite_ore",
+    "earths_core:galena_ore",
+    "earths_core:deepslate_galena_ore",
+    "earths_core:sphalerite_ore",
+    "earths_core:deepslate_sphalerite_ore",
+    "earths_core:pentlandite_ore",
+    "earths_core:deepslate_pentlandite_ore",
+    "earths_core:molybdenite_ore",
+    "earths_core:deepslate_molybdenite_ore"
+  ]
+}

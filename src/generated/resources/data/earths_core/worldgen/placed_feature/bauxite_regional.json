@@ -1,0 +1,37 @@
+{
+  "feature": "earths_core:bauxite",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 2
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "max_inclusive": {
+          "absolute": 96
+        },
+        "min_inclusive": {
+          "absolute": 20
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "earths_core:mineral_region",
+      "chance": 0.8,
+      "mineral": "bauxite",
+      "provinces": [
+        "sedimentary_basin",
+        "craton"
+      ],
+      "regional": true
+    }
+  ]
+}

@@ -1,0 +1,6184 @@
+{
+  "expedition/root": {
+    "display": {
+      "icon": {
+        "id": "earths_core:field_guide"
+      },
+      "title": {
+        "translate": "advancement.earths_core.root.title"
+      },
+      "description": {
+        "translate": "advancement.earths_core.root.description"
+      },
+      "frame": "task",
+      "show_toast": false,
+      "announce_to_chat": false,
+      "hidden": false,
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+    },
+    "criteria": {
+      "certified": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:field_guide"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "certified"
+      ]
+    ],
+    "sends_telemetry_event": false
+  },
+  "expedition/crust_survey": {
+    "display": {
+      "icon": {
+        "id": "earths_core:geological_terminal"
+      },
+      "title": {
+        "translate": "advancement.earths_core.crust_survey.title"
+      },
+      "description": {
+        "translate": "advancement.earths_core.crust_survey.description"
+      },
+      "frame": "task",
+      "show_toast": true,
+      "announce_to_chat": false,
+      "hidden": false
+    },
+    "criteria": {
+      "certified": {
+        "trigger": "minecraft:impossible"
+      }
+    },
+    "requirements": [
+      [
+        "certified"
+      ]
+    ],
+    "sends_telemetry_event": false,
+    "parent": "earths_core:expedition/root"
+  },
+  "expedition/moho_project": {
+    "display": {
+      "icon": {
+        "id": "earths_core:wellhead"
+      },
+      "title": {
+        "translate": "advancement.earths_core.moho_project.title"
+      },
+      "description": {
+        "translate": "advancement.earths_core.moho_project.description"
+      },
+      "frame": "task",
+      "show_toast": true,
+      "announce_to_chat": false,
+      "hidden": false
+    },
+    "criteria": {
+      "certified": {
+        "trigger": "minecraft:impossible"
+      }
+    },
+    "requirements": [
+      [
+        "certified"
+      ]
+    ],
+    "sends_telemetry_event": false,
+    "parent": "earths_core:expedition/crust_survey"
+  },
+  "expedition/thermal_project": {
+    "display": {
+      "icon": {
+        "id": "earths_core:steam_turbine"
+      },
+      "title": {
+        "translate": "advancement.earths_core.thermal_project.title"
+      },
+      "description": {
+        "translate": "advancement.earths_core.thermal_project.description"
+      },
+      "frame": "task",
+      "show_toast": true,
+      "announce_to_chat": false,
+      "hidden": false
+    },
+    "criteria": {
+      "certified": {
+        "trigger": "minecraft:impossible"
+      }
+    },
+    "requirements": [
+      [
+        "certified"
+      ]
+    ],
+    "sends_telemetry_event": false,
+    "parent": "earths_core:expedition/moho_project"
+  },
+  "expedition/mantle_engineering": {
+    "display": {
+      "icon": {
+        "id": "earths_core:hpht_press"
+      },
+      "title": {
+        "translate": "advancement.earths_core.mantle_engineering.title"
+      },
+      "description": {
+        "translate": "advancement.earths_core.mantle_engineering.description"
+      },
+      "frame": "task",
+      "show_toast": true,
+      "announce_to_chat": false,
+      "hidden": false
+    },
+    "criteria": {
+      "certified": {
+        "trigger": "minecraft:impossible"
+      }
+    },
+    "requirements": [
+      [
+        "certified"
+      ]
+    ],
+    "sends_telemetry_event": false,
+    "parent": "earths_core:expedition/thermal_project"
+  },
+  "expedition/inner_core_expedition": {
+    "display": {
+      "icon": {
+        "id": "earths_core:descent_capsule"
+      },
+      "title": {
+        "translate": "advancement.earths_core.inner_core_expedition.title"
+      },
+      "description": {
+        "translate": "advancement.earths_core.inner_core_expedition.description"
+      },
+      "frame": "task",
+      "show_toast": true,
+      "announce_to_chat": false,
+      "hidden": false
+    },
+    "criteria": {
+      "certified": {
+        "trigger": "minecraft:impossible"
+      }
+    },
+    "requirements": [
+      [
+        "certified"
+      ]
+    ],
+    "sends_telemetry_event": false,
+    "parent": "earths_core:expedition/mantle_engineering"
+  },
+  "expedition/earth_archive": {
+    "display": {
+      "icon": {
+        "id": "earths_core:project_dossier"
+      },
+      "title": {
+        "translate": "advancement.earths_core.earth_archive.title"
+      },
+      "description": {
+        "translate": "advancement.earths_core.earth_archive.description"
+      },
+      "frame": "challenge",
+      "show_toast": true,
+      "announce_to_chat": true,
+      "hidden": false
+    },
+    "criteria": {
+      "certified": {
+        "trigger": "minecraft:impossible"
+      }
+    },
+    "requirements": [
+      [
+        "certified"
+      ]
+    ],
+    "sends_telemetry_event": false,
+    "parent": "earths_core:expedition/inner_core_expedition"
+  },
+  "recipes/active_cooler": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:pressure_alloy_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:fluid_pipe"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:cooling_unit"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:bucket"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:active_cooler"
+      ]
+    }
+  },
+  "recipes/alloy_furnace": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:blast_furnace"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:alloy_furnace"
+      ]
+    }
+  },
+  "recipes/basalt": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:basalt_core"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:basalt"
+      ]
+    }
+  },
+  "recipes/battery": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "#c:ingots/lead"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:battery"
+      ]
+    }
+  },
+  "recipes/blowout_preventer": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:piston"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:blowout_preventer"
+      ]
+    }
+  },
+  "recipes/carbide_drill_bit": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:tungsten_carbide"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:drill_bit"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:carbide_drill_bit"
+      ]
+    }
+  },
+  "recipes/casing_segment": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:casing_segment"
+      ]
+    }
+  },
+  "recipes/chromium_blasting_from_deepslate": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:deepslate_chromite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:chromium_blasting_from_deepslate"
+      ]
+    }
+  },
+  "recipes/chromium_blasting_from_ore": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:chromite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:chromium_blasting_from_ore"
+      ]
+    }
+  },
+  "recipes/chromium_blasting_from_raw": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:chromite_raw"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:chromium_blasting_from_raw"
+      ]
+    }
+  },
+  "recipes/chromium_smelting_from_deepslate": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:deepslate_chromite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:chromium_smelting_from_deepslate"
+      ]
+    }
+  },
+  "recipes/chromium_smelting_from_ore": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:chromite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:chromium_smelting_from_ore"
+      ]
+    }
+  },
+  "recipes/chromium_smelting_from_raw": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:chromite_raw"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:chromium_smelting_from_raw"
+      ]
+    }
+  },
+  "recipes/cooling_tower": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_plate"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:iron_rod"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:fluid_pipe"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:bucket"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:cooling_tower"
+      ]
+    }
+  },
+  "recipes/cooling_unit": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:bucket"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:cooling_unit"
+      ]
+    }
+  },
+  "recipes/core_analyzer": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:core_analyzer"
+      ]
+    }
+  },
+  "recipes/core_casing": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:core_shield_alloy"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:superconducting_coil"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:mantle_casing"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:core_casing"
+      ]
+    }
+  },
+  "recipes/core_pressure_hull": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:core_shield_alloy"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:core_casing"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:core_pressure_hull"
+      ]
+    }
+  },
+  "recipes/core_shield_alloy": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:phase_ceramic"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:bridgmanite_core"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "#c:ingots/tungsten"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:core_shield_alloy"
+      ]
+    }
+  },
+  "recipes/deep_cargo_port": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_plate"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:copper_plate"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:pressure_feedthrough"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:battery"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_5": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4",
+        "has_5"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:deep_cargo_port"
+      ]
+    }
+  },
+  "recipes/deep_observatory": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:phase_ceramic"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:superconducting_coil"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:geophysical_scanner"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:thermal_composite"
+            }
+          ]
+        }
+      },
+      "has_5": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:core_shield_alloy"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4",
+        "has_5"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:deep_observatory"
+      ]
+    }
+  },
+  "recipes/deep_relay": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:phase_ceramic"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:superconducting_coil"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:core_shield_alloy"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:deep_relay"
+      ]
+    }
+  },
+  "recipes/derrick": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:derrick"
+      ]
+    }
+  },
+  "recipes/descent_capsule": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:pressure_alloy_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:thermal_composite"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:engineering_console"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:bucket"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:descent_capsule"
+      ]
+    }
+  },
+  "recipes/drill_bit": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:drill_bit"
+      ]
+    }
+  },
+  "recipes/drill_controller": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:comparator"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:drill_controller"
+      ]
+    }
+  },
+  "recipes/drill_pipe": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_rod"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:drill_pipe"
+      ]
+    }
+  },
+  "recipes/eclogite": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:eclogite_core"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:eclogite"
+      ]
+    }
+  },
+  "recipes/electric_furnace": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:furnace"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:electric_furnace"
+      ]
+    }
+  },
+  "recipes/electromagnetic_probe": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:superconducting_coil"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:plasma_drill_bit"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:core_shield_alloy"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:electromagnetic_probe"
+      ]
+    }
+  },
+  "recipes/electromagnetic_surveyor": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:magnetometer"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_ingot"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:electromagnetic_surveyor"
+      ]
+    }
+  },
+  "recipes/empty_can": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:empty_can"
+      ]
+    }
+  },
+  "recipes/engineering_console": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:drill_controller"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:engineering_console"
+      ]
+    }
+  },
+  "recipes/fe_cable": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:fe_cable"
+      ]
+    }
+  },
+  "recipes/ferropericlase": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:ferropericlase_core"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:ferropericlase"
+      ]
+    }
+  },
+  "recipes/field_guide": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:book"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:compass"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:field_guide"
+      ]
+    }
+  },
+  "recipes/fluid_pipe": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:fluid_pipe"
+      ]
+    }
+  },
+  "recipes/fuel_generator": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:furnace"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:fuel_generator"
+      ]
+    }
+  },
+  "recipes/gabbro": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:gabbro_core"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:gabbro"
+      ]
+    }
+  },
+  "recipes/gas_separator": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:stainless_steel_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:fluid_pipe"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:bucket"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:gas_separator"
+      ]
+    }
+  },
+  "recipes/geological_hammer": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:stick"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:geological_hammer"
+      ]
+    }
+  },
+  "recipes/geological_terminal": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:survey_station"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:geological_terminal"
+      ]
+    }
+  },
+  "recipes/geophysical_scanner": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:pressure_alloy_ingot"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:seismometer"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:geophysical_scanner"
+      ]
+    }
+  },
+  "recipes/geothermal_generator": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:fluid_pipe"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:fuel_generator"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:geothermal_generator"
+      ]
+    }
+  },
+  "recipes/gneiss": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:gneiss_core"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:gneiss"
+      ]
+    }
+  },
+  "recipes/granulite": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:granulite_core"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:granulite"
+      ]
+    }
+  },
+  "recipes/gravimeter": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_rod"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_ingot"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:gravimeter"
+      ]
+    }
+  },
+  "recipes/habitat_controller": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:phase_ceramic"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:superconducting_coil"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:oxygen_cell"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:life_support_station"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:core_casing"
+            }
+          ]
+        }
+      },
+      "has_5": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:core_pressure_hull"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4",
+        "has_5"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:habitat_controller"
+      ]
+    }
+  },
+  "recipes/heat_exchanger": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:stainless_steel_plate"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:fluid_pipe"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:bucket"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:heat_exchanger"
+      ]
+    }
+  },
+  "recipes/hpht_press": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:pressure_alloy_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:piston"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:alloy_furnace"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:hpht_press"
+      ]
+    }
+  },
+  "recipes/injection_wellhead": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_plate"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:fluid_pipe"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:mud_pump"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:wellhead"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:injection_wellhead"
+      ]
+    }
+  },
+  "recipes/item_pipe": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:hopper"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:item_pipe"
+      ]
+    }
+  },
+  "recipes/lead_blasting_from_deepslate": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:deepslate_galena_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:lead_blasting_from_deepslate"
+      ]
+    }
+  },
+  "recipes/lead_blasting_from_ore": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:galena_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:lead_blasting_from_ore"
+      ]
+    }
+  },
+  "recipes/lead_blasting_from_raw": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:galena_raw"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:lead_blasting_from_raw"
+      ]
+    }
+  },
+  "recipes/lead_smelting_from_deepslate": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:deepslate_galena_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:lead_smelting_from_deepslate"
+      ]
+    }
+  },
+  "recipes/lead_smelting_from_ore": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:galena_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:lead_smelting_from_ore"
+      ]
+    }
+  },
+  "recipes/lead_smelting_from_raw": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:galena_raw"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:lead_smelting_from_raw"
+      ]
+    }
+  },
+  "recipes/life_support_station": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:mud_pump"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:life_support_station"
+      ]
+    }
+  },
+  "recipes/logging_probe": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:copper_plate"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_rod"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:logging_probe"
+      ]
+    }
+  },
+  "recipes/magnetometer": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:bronze_ingot"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:magnetometer"
+      ]
+    }
+  },
+  "recipes/mantle_casing": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:phase_ceramic"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:core_shield_alloy"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:thermal_casing"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:mantle_casing"
+      ]
+    }
+  },
+  "recipes/mantle_pressure_hull": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:nickel_steel_plate"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:mantle_casing"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:mantle_pressure_hull"
+      ]
+    }
+  },
+  "recipes/metal_worker": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:piston"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:metal_worker"
+      ]
+    }
+  },
+  "recipes/mission_control": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:superconducting_coil"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:geological_terminal"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_plate"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:mission_control"
+      ]
+    }
+  },
+  "recipes/molybdenum_blasting_from_deepslate": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:deepslate_molybdenite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:molybdenum_blasting_from_deepslate"
+      ]
+    }
+  },
+  "recipes/molybdenum_blasting_from_ore": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:molybdenite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:molybdenum_blasting_from_ore"
+      ]
+    }
+  },
+  "recipes/molybdenum_blasting_from_raw": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:molybdenite_raw"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:molybdenum_blasting_from_raw"
+      ]
+    }
+  },
+  "recipes/molybdenum_smelting_from_deepslate": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:deepslate_molybdenite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:molybdenum_smelting_from_deepslate"
+      ]
+    }
+  },
+  "recipes/molybdenum_smelting_from_ore": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:molybdenite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:molybdenum_smelting_from_ore"
+      ]
+    }
+  },
+  "recipes/molybdenum_smelting_from_raw": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:molybdenite_raw"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:molybdenum_smelting_from_raw"
+      ]
+    }
+  },
+  "recipes/mud_pump": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:bucket"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:mud_pump"
+      ]
+    }
+  },
+  "recipes/nickel_blasting_from_deepslate": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:deepslate_pentlandite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:nickel_blasting_from_deepslate"
+      ]
+    }
+  },
+  "recipes/nickel_blasting_from_ore": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:pentlandite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:nickel_blasting_from_ore"
+      ]
+    }
+  },
+  "recipes/nickel_blasting_from_raw": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:pentlandite_raw"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:nickel_blasting_from_raw"
+      ]
+    }
+  },
+  "recipes/nickel_smelting_from_deepslate": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:deepslate_pentlandite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:nickel_smelting_from_deepslate"
+      ]
+    }
+  },
+  "recipes/nickel_smelting_from_ore": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:pentlandite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:nickel_smelting_from_ore"
+      ]
+    }
+  },
+  "recipes/nickel_smelting_from_raw": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:pentlandite_raw"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:nickel_smelting_from_raw"
+      ]
+    }
+  },
+  "recipes/phase_ceramic": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:ringwoodite_core"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:thermal_composite"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:phase_ceramic"
+      ]
+    }
+  },
+  "recipes/plasma_drill_bit": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:core_shield_alloy"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:thermal_drill_bit"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:phase_ceramic"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:plasma_drill_bit"
+      ]
+    }
+  },
+  "recipes/plasma_drive": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:core_shield_alloy"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:furnace"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:plasma_drive"
+      ]
+    }
+  },
+  "recipes/post_perovskite": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:post_perovskite_core"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:post_perovskite"
+      ]
+    }
+  },
+  "recipes/pressure_alloy_ingot": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "#c:ingots/nickel"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "#c:ingots/chromium"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:pressure_alloy_ingot"
+      ]
+    }
+  },
+  "recipes/pressure_casing": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:pressure_alloy_ingot"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:pressure_casing"
+      ]
+    }
+  },
+  "recipes/pressure_feedthrough": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:core_pressure_hull"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:copper_plate"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:fe_cable"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:fluid_pipe"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:item_pipe"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:pressure_feedthrough"
+      ]
+    }
+  },
+  "recipes/pressure_hatch": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:core_pressure_hull"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:core_casing"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:pressure_hatch"
+      ]
+    }
+  },
+  "recipes/pressure_helmet": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:pressure_alloy_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:thermal_composite"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:pressure_helmet"
+      ]
+    }
+  },
+  "recipes/pressure_rover": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:copper_plate"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_plate"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:battery"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:iron_rod"
+            }
+          ]
+        }
+      },
+      "has_5": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4",
+        "has_5"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:pressure_rover"
+      ]
+    }
+  },
+  "recipes/pressure_suit": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:pressure_alloy_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:thermal_composite"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:pressure_suit"
+      ]
+    }
+  },
+  "recipes/pressure_window": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:core_pressure_hull"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:pressure_window"
+      ]
+    }
+  },
+  "recipes/probe_launcher": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:superconducting_coil"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:core_shield_alloy"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:phase_ceramic"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:plasma_drive"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_ingot"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:probe_launcher"
+      ]
+    }
+  },
+  "recipes/production_wellhead": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_plate"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:fluid_pipe"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:wellhead"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:production_wellhead"
+      ]
+    }
+  },
+  "recipes/project_dossier": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:paper"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:leather"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:iron_plate"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:project_dossier"
+      ]
+    }
+  },
+  "recipes/pumpjack": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:piston"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:pumpjack"
+      ]
+    }
+  },
+  "recipes/refinery": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:bucket"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:furnace"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:refinery"
+      ]
+    }
+  },
+  "recipes/reinforced_drill_bit": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:pressure_alloy_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:carbide_drill_bit"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "#c:ingots/tungsten"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:reinforced_drill_bit"
+      ]
+    }
+  },
+  "recipes/repair_kit": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_plate"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:lubricant_can"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_rod"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:repair_kit"
+      ]
+    }
+  },
+  "recipes/rover_dock": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:copper_plate"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_plate"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:battery"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_5": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4",
+        "has_5"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:rover_dock"
+      ]
+    }
+  },
+  "recipes/rover_route_card": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:iron_plate"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:paper"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:rover_route_card"
+      ]
+    }
+  },
+  "recipes/schist": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:schist_core"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:schist"
+      ]
+    }
+  },
+  "recipes/seismic_source": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:piston"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:seismic_source"
+      ]
+    }
+  },
+  "recipes/seismometer": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:compass"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:seismometer"
+      ]
+    }
+  },
+  "recipes/steam_turbine": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_plate"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_rod"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:fluid_pipe"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:fuel_generator"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:steam_turbine"
+      ]
+    }
+  },
+  "recipes/stimulation_pump": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:piston"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:pressure_alloy_ingot"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:mud_pump"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:stimulation_pump"
+      ]
+    }
+  },
+  "recipes/storage_tank": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:storage_tank"
+      ]
+    }
+  },
+  "recipes/superconducting_coil": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:gold_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "#c:ingots/molybdenum"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:liquid_iron_nickel_core"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:superconducting_coil"
+      ]
+    }
+  },
+  "recipes/survey_station": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:compass"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:survey_station"
+      ]
+    }
+  },
+  "recipes/telemetry_linker": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_plate"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:telemetry_linker"
+      ]
+    }
+  },
+  "recipes/thermal_casing": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:thermal_composite"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:pressure_casing"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:thermal_casing"
+      ]
+    }
+  },
+  "recipes/thermal_composite": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:peridotite_core"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "#c:ingots/chromium"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "#c:ingots/molybdenum"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:thermal_composite"
+      ]
+    }
+  },
+  "recipes/thermal_drill_bit": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:thermal_composite"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:reinforced_drill_bit"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:thermal_drill_bit"
+      ]
+    }
+  },
+  "recipes/tin_blasting_from_deepslate": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:deepslate_cassiterite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:tin_blasting_from_deepslate"
+      ]
+    }
+  },
+  "recipes/tin_blasting_from_ore": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:cassiterite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:tin_blasting_from_ore"
+      ]
+    }
+  },
+  "recipes/tin_blasting_from_raw": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:cassiterite_raw"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:tin_blasting_from_raw"
+      ]
+    }
+  },
+  "recipes/tin_smelting_from_deepslate": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:deepslate_cassiterite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:tin_smelting_from_deepslate"
+      ]
+    }
+  },
+  "recipes/tin_smelting_from_ore": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:cassiterite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:tin_smelting_from_ore"
+      ]
+    }
+  },
+  "recipes/tin_smelting_from_raw": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:cassiterite_raw"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:tin_smelting_from_raw"
+      ]
+    }
+  },
+  "recipes/top_drive": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:piston"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:top_drive"
+      ]
+    }
+  },
+  "recipes/tungsten_blasting_from_deepslate": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:deepslate_wolframite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:tungsten_blasting_from_deepslate"
+      ]
+    }
+  },
+  "recipes/tungsten_blasting_from_ore": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:wolframite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:tungsten_blasting_from_ore"
+      ]
+    }
+  },
+  "recipes/tungsten_blasting_from_raw": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:wolframite_raw"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:tungsten_blasting_from_raw"
+      ]
+    }
+  },
+  "recipes/tungsten_smelting_from_deepslate": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:deepslate_wolframite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:tungsten_smelting_from_deepslate"
+      ]
+    }
+  },
+  "recipes/tungsten_smelting_from_ore": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:wolframite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:tungsten_smelting_from_ore"
+      ]
+    }
+  },
+  "recipes/tungsten_smelting_from_raw": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:wolframite_raw"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:tungsten_smelting_from_raw"
+      ]
+    }
+  },
+  "recipes/turbine_generator": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:pressure_alloy_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:fluid_pipe"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:fuel_generator"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:turbine_generator"
+      ]
+    }
+  },
+  "recipes/well_logger": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:glass"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:copper_plate"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_plate"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_rod"
+            }
+          ]
+        }
+      },
+      "has_5": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:battery"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4",
+        "has_5"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:well_logger"
+      ]
+    }
+  },
+  "recipes/well_stabilizer": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:pressure_alloy_ingot"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "#c:ingots/tungsten"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:well_stabilizer"
+      ]
+    }
+  },
+  "recipes/wellhead": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:iron_ingot"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:wellhead"
+      ]
+    }
+  },
+  "recipes/zinc_blasting_from_deepslate": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:deepslate_sphalerite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:zinc_blasting_from_deepslate"
+      ]
+    }
+  },
+  "recipes/zinc_blasting_from_ore": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:sphalerite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:zinc_blasting_from_ore"
+      ]
+    }
+  },
+  "recipes/zinc_blasting_from_raw": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:sphalerite_raw"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:zinc_blasting_from_raw"
+      ]
+    }
+  },
+  "recipes/zinc_smelting_from_deepslate": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:deepslate_sphalerite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:zinc_smelting_from_deepslate"
+      ]
+    }
+  },
+  "recipes/zinc_smelting_from_ore": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:sphalerite_ore"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:zinc_smelting_from_ore"
+      ]
+    }
+  },
+  "recipes/zinc_smelting_from_raw": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:sphalerite_raw"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:zinc_smelting_from_raw"
+      ]
+    }
+  },
+  "recipes/completion_manifold": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_plate"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:blowout_preventer"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_rod"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:mud_pump"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:copper_plate"
+            }
+          ]
+        }
+      },
+      "has_5": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:redstone"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4",
+        "has_5"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:completion_manifold"
+      ]
+    }
+  },
+  "recipes/core_submersible": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:core_shield_alloy"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:superconducting_coil"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:battery"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:electromagnetic_probe"
+            }
+          ]
+        }
+      },
+      "has_4": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:empty_can"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3",
+        "has_4"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:core_submersible"
+      ]
+    }
+  },
+  "recipes/phase_insulation_liner": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_0": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:transition_assemblage"
+            }
+          ]
+        }
+      },
+      "has_1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:thermal_composite"
+            }
+          ]
+        }
+      },
+      "has_2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:copper_plate"
+            }
+          ]
+        }
+      },
+      "has_3": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:phase_ceramic"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_0",
+        "has_1",
+        "has_2",
+        "has_3"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:phase_insulation_liner"
+      ]
+    }
+  },
+  "expedition/well_control": {
+    "display": {
+      "icon": {
+        "id": "earths_core:blowout_preventer"
+      },
+      "title": {
+        "translate": "advancement.earths_core.well_control.title"
+      },
+      "description": {
+        "translate": "advancement.earths_core.well_control.description"
+      },
+      "frame": "task",
+      "show_toast": true,
+      "announce_to_chat": false,
+      "hidden": false
+    },
+    "criteria": {
+      "certified": {
+        "trigger": "minecraft:impossible"
+      }
+    },
+    "requirements": [
+      [
+        "certified"
+      ]
+    ],
+    "sends_telemetry_event": false,
+    "parent": "earths_core:expedition/root"
+  },
+  "expedition/hydrocarbon_project": {
+    "display": {
+      "icon": {
+        "id": "earths_core:gas_separator"
+      },
+      "title": {
+        "translate": "advancement.earths_core.hydrocarbon_project.title"
+      },
+      "description": {
+        "translate": "advancement.earths_core.hydrocarbon_project.description"
+      },
+      "frame": "task",
+      "show_toast": true,
+      "announce_to_chat": false,
+      "hidden": false
+    },
+    "criteria": {
+      "certified": {
+        "trigger": "minecraft:impossible"
+      }
+    },
+    "requirements": [
+      [
+        "certified"
+      ]
+    ],
+    "sends_telemetry_event": false,
+    "parent": "earths_core:expedition/root"
+  },
+  "recipes/core_miner": {
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+      "has_material": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "earths_core:steel_plate"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+      [
+        "has_material"
+      ]
+    ],
+    "rewards": {
+      "recipes": [
+        "earths_core:core_miner"
+      ]
+    }
+  }
+}

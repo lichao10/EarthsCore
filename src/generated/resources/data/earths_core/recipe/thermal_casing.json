@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "earths_core:pressure_casing"
+    },
+    "T": {
+      "item": "earths_core:thermal_composite"
+    }
+  },
+  "pattern": [
+    "T T",
+    "TPT",
+    "T T"
+  ],
+  "result": {
+    "count": 32,
+    "id": "earths_core:thermal_casing"
+  }
+}

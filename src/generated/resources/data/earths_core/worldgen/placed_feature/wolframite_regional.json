@@ -1,0 +1,37 @@
+{
+  "feature": "earths_core:wolframite",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 3
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "max_inclusive": {
+          "absolute": 0
+        },
+        "min_inclusive": {
+          "absolute": -64
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "earths_core:mineral_region",
+      "chance": 0.8,
+      "mineral": "wolframite",
+      "provinces": [
+        "craton",
+        "orogenic_belt"
+      ],
+      "regional": true
+    }
+  ]
+}

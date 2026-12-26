@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "earths_core:pressure_alloy_ingot"
+    },
+    "B": {
+      "item": "earths_core:carbide_drill_bit"
+    },
+    "T": {
+      "tag": "c:ingots/tungsten"
+    }
+  },
+  "pattern": [
+    " A ",
+    "ABA",
+    " T "
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:reinforced_drill_bit"
+  }
+}

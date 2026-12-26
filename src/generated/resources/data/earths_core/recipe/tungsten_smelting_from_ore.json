@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "ingredient": {
+    "item": "earths_core:wolframite_ore"
+  },
+  "result": {
+    "count": 1,
+    "id": "earths_core:tungsten_ingot"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "earths_core:core_shield_alloy"
+    },
+    "B": {
+      "item": "earths_core:battery"
+    },
+    "C": {
+      "item": "earths_core:superconducting_coil"
+    },
+    "E": {
+      "item": "earths_core:empty_can"
+    },
+    "P": {
+      "item": "earths_core:electromagnetic_probe"
+    }
+  },
+  "pattern": [
+    "ACA",
+    "BPB",
+    "AEA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:core_submersible"
+  }
+}

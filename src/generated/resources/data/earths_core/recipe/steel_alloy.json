@@ -1,0 +1,18 @@
+{
+  "type": "earths_core:processing",
+  "energy": 160,
+  "ingredients": [
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "minecraft:coal"
+    }
+  ],
+  "machine": "alloy_furnace",
+  "result": {
+    "count": 1,
+    "id": "earths_core:steel_ingot"
+  },
+  "time": 8
+}

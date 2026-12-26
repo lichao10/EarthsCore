@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "earths_core:pressure_alloy_ingot"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "W": {
+      "tag": "c:ingots/tungsten"
+    }
+  },
+  "pattern": [
+    "CRC",
+    "AWA",
+    "CRC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:well_stabilizer"
+  }
+}

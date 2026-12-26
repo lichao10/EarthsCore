@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "F": {
+      "item": "earths_core:fuel_generator"
+    },
+    "P": {
+      "item": "earths_core:fluid_pipe"
+    },
+    "R": {
+      "item": "earths_core:steel_rod"
+    },
+    "S": {
+      "item": "earths_core:steel_plate"
+    }
+  },
+  "pattern": [
+    "SRS",
+    "PFP",
+    "SCS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:steam_turbine"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "earths_core:block/pressure_window",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "earths_core:block/pressure_window",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "earths_core:block/pressure_window"
+    },
+    "facing=south": {
+      "model": "earths_core:block/pressure_window",
+      "y": 180
+    },
+    "facing=up": {
+      "model": "earths_core:block/pressure_window",
+      "x": 270
+    },
+    "facing=west": {
+      "model": "earths_core:block/pressure_window",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "textures": {
+    "0": "earths_core:block/core_analyzer",
+    "particle": "earths_core:block/core_analyzer"
+  },
+  "elements": [
+    {
+      "name": "Run lamp",
+      "from": [
+        11.15,
+        1,
+        0.71
+      ],
+      "to": [
+        13.85,
+        1.5,
+        0.74
+      ],
+      "faces": {
+        "north": {
+          "texture": "#0",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#0",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        }
+      },
+      "shade": false,
+      "light_emission": 15
+    }
+  ],
+  "ambientocclusion": false
+}

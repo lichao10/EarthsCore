@@ -1,0 +1,546 @@
+{
+  "earths_core:bauxite": {
+    "feature": "earths_core:bauxite",
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 5
+      },
+      {
+        "type": "minecraft:in_square"
+      },
+      {
+        "type": "minecraft:height_range",
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": {
+            "absolute": 20
+          },
+          "max_inclusive": {
+            "absolute": 96
+          }
+        }
+      },
+      {
+        "type": "minecraft:biome"
+      },
+      {
+        "type": "earths_core:mineral_region",
+        "mineral": "bauxite"
+      }
+    ]
+  },
+  "earths_core:bauxite_regional": {
+    "feature": "earths_core:bauxite",
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 2
+      },
+      {
+        "type": "minecraft:in_square"
+      },
+      {
+        "type": "minecraft:height_range",
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": {
+            "absolute": 20
+          },
+          "max_inclusive": {
+            "absolute": 96
+          }
+        }
+      },
+      {
+        "type": "minecraft:biome"
+      },
+      {
+        "type": "earths_core:mineral_region",
+        "mineral": "bauxite",
+        "regional": true,
+        "provinces": [
+          "sedimentary_basin",
+          "craton"
+        ],
+        "chance": 0.8
+      }
+    ]
+  },
+  "earths_core:cassiterite": {
+    "feature": "earths_core:cassiterite",
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 5
+      },
+      {
+        "type": "minecraft:in_square"
+      },
+      {
+        "type": "minecraft:height_range",
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": {
+            "absolute": -48
+          },
+          "max_inclusive": {
+            "absolute": 48
+          }
+        }
+      },
+      {
+        "type": "minecraft:biome"
+      },
+      {
+        "type": "earths_core:mineral_region",
+        "mineral": "cassiterite"
+      }
+    ]
+  },
+  "earths_core:cassiterite_regional": {
+    "feature": "earths_core:cassiterite",
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 3
+      },
+      {
+        "type": "minecraft:in_square"
+      },
+      {
+        "type": "minecraft:height_range",
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": {
+            "absolute": -48
+          },
+          "max_inclusive": {
+            "absolute": 48
+          }
+        }
+      },
+      {
+        "type": "minecraft:biome"
+      },
+      {
+        "type": "earths_core:mineral_region",
+        "mineral": "cassiterite",
+        "regional": true,
+        "provinces": [
+          "craton",
+          "orogenic_belt"
+        ],
+        "chance": 0.8
+      }
+    ]
+  },
+  "earths_core:chromite": {
+    "feature": "earths_core:chromite",
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 5
+      },
+      {
+        "type": "minecraft:in_square"
+      },
+      {
+        "type": "minecraft:height_range",
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": {
+            "absolute": -64
+          },
+          "max_inclusive": {
+            "absolute": 0
+          }
+        }
+      },
+      {
+        "type": "minecraft:biome"
+      },
+      {
+        "type": "earths_core:mineral_region",
+        "mineral": "chromite"
+      }
+    ]
+  },
+  "earths_core:chromite_regional": {
+    "feature": "earths_core:chromite",
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 3
+      },
+      {
+        "type": "minecraft:in_square"
+      },
+      {
+        "type": "minecraft:height_range",
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": {
+            "absolute": -64
+          },
+          "max_inclusive": {
+            "absolute": 0
+          }
+        }
+      },
+      {
+        "type": "minecraft:biome"
+      },
+      {
+        "type": "earths_core:mineral_region",
+        "mineral": "chromite",
+        "regional": true,
+        "provinces": [
+          "rift_zone",
+          "orogenic_belt"
+        ],
+        "chance": 0.8
+      }
+    ]
+  },
+  "earths_core:galena": {
+    "feature": "earths_core:galena",
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 5
+      },
+      {
+        "type": "minecraft:in_square"
+      },
+      {
+        "type": "minecraft:height_range",
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": {
+            "absolute": -48
+          },
+          "max_inclusive": {
+            "absolute": 48
+          }
+        }
+      },
+      {
+        "type": "minecraft:biome"
+      },
+      {
+        "type": "earths_core:mineral_region",
+        "mineral": "galena"
+      }
+    ]
+  },
+  "earths_core:galena_regional": {
+    "feature": "earths_core:galena",
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 3
+      },
+      {
+        "type": "minecraft:in_square"
+      },
+      {
+        "type": "minecraft:height_range",
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": {
+            "absolute": -48
+          },
+          "max_inclusive": {
+            "absolute": 48
+          }
+        }
+      },
+      {
+        "type": "minecraft:biome"
+      },
+      {
+        "type": "earths_core:mineral_region",
+        "mineral": "galena",
+        "regional": true,
+        "provinces": [
+          "sedimentary_basin",
+          "orogenic_belt"
+        ],
+        "chance": 0.8
+      }
+    ]
+  },
+  "earths_core:molybdenite": {
+    "feature": "earths_core:molybdenite",
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 5
+      },
+      {
+        "type": "minecraft:in_square"
+      },
+      {
+        "type": "minecraft:height_range",
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": {
+            "absolute": -48
+          },
+          "max_inclusive": {
+            "absolute": 48
+          }
+        }
+      },
+      {
+        "type": "minecraft:biome"
+      },
+      {
+        "type": "earths_core:mineral_region",
+        "mineral": "molybdenite"
+      }
+    ]
+  },
+  "earths_core:molybdenite_regional": {
+    "feature": "earths_core:molybdenite",
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 3
+      },
+      {
+        "type": "minecraft:in_square"
+      },
+      {
+        "type": "minecraft:height_range",
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": {
+            "absolute": -48
+          },
+          "max_inclusive": {
+            "absolute": 48
+          }
+        }
+      },
+      {
+        "type": "minecraft:biome"
+      },
+      {
+        "type": "earths_core:mineral_region",
+        "mineral": "molybdenite",
+        "regional": true,
+        "provinces": [
+          "volcanic_province",
+          "orogenic_belt"
+        ],
+        "chance": 0.8
+      }
+    ]
+  },
+  "earths_core:pentlandite": {
+    "feature": "earths_core:pentlandite",
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 5
+      },
+      {
+        "type": "minecraft:in_square"
+      },
+      {
+        "type": "minecraft:height_range",
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": {
+            "absolute": -48
+          },
+          "max_inclusive": {
+            "absolute": 48
+          }
+        }
+      },
+      {
+        "type": "minecraft:biome"
+      },
+      {
+        "type": "earths_core:mineral_region",
+        "mineral": "pentlandite"
+      }
+    ]
+  },
+  "earths_core:pentlandite_regional": {
+    "feature": "earths_core:pentlandite",
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 3
+      },
+      {
+        "type": "minecraft:in_square"
+      },
+      {
+        "type": "minecraft:height_range",
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": {
+            "absolute": -48
+          },
+          "max_inclusive": {
+            "absolute": 48
+          }
+        }
+      },
+      {
+        "type": "minecraft:biome"
+      },
+      {
+        "type": "earths_core:mineral_region",
+        "mineral": "pentlandite",
+        "regional": true,
+        "provinces": [
+          "rift_zone",
+          "volcanic_province"
+        ],
+        "chance": 0.8
+      }
+    ]
+  },
+  "earths_core:sphalerite": {
+    "feature": "earths_core:sphalerite",
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 5
+      },
+      {
+        "type": "minecraft:in_square"
+      },
+      {
+        "type": "minecraft:height_range",
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": {
+            "absolute": -48
+          },
+          "max_inclusive": {
+            "absolute": 48
+          }
+        }
+      },
+      {
+        "type": "minecraft:biome"
+      },
+      {
+        "type": "earths_core:mineral_region",
+        "mineral": "sphalerite"
+      }
+    ]
+  },
+  "earths_core:sphalerite_regional": {
+    "feature": "earths_core:sphalerite",
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 3
+      },
+      {
+        "type": "minecraft:in_square"
+      },
+      {
+        "type": "minecraft:height_range",
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": {
+            "absolute": -48
+          },
+          "max_inclusive": {
+            "absolute": 48
+          }
+        }
+      },
+      {
+        "type": "minecraft:biome"
+      },
+      {
+        "type": "earths_core:mineral_region",
+        "mineral": "sphalerite",
+        "regional": true,
+        "provinces": [
+          "sedimentary_basin",
+          "rift_zone"
+        ],
+        "chance": 0.8
+      }
+    ]
+  },
+  "earths_core:wolframite": {
+    "feature": "earths_core:wolframite",
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 5
+      },
+      {
+        "type": "minecraft:in_square"
+      },
+      {
+        "type": "minecraft:height_range",
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": {
+            "absolute": -64
+          },
+          "max_inclusive": {
+            "absolute": 0
+          }
+        }
+      },
+      {
+        "type": "minecraft:biome"
+      },
+      {
+        "type": "earths_core:mineral_region",
+        "mineral": "wolframite"
+      }
+    ]
+  },
+  "earths_core:wolframite_regional": {
+    "feature": "earths_core:wolframite",
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 3
+      },
+      {
+        "type": "minecraft:in_square"
+      },
+      {
+        "type": "minecraft:height_range",
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": {
+            "absolute": -64
+          },
+          "max_inclusive": {
+            "absolute": 0
+          }
+        }
+      },
+      {
+        "type": "minecraft:biome"
+      },
+      {
+        "type": "earths_core:mineral_region",
+        "mineral": "wolframite",
+        "regional": true,
+        "provinces": [
+          "craton",
+          "orogenic_belt"
+        ],
+        "chance": 0.8
+      }
+    ]
+  }
+}

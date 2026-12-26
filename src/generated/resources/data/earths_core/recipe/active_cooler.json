@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "earths_core:pressure_alloy_ingot"
+    },
+    "B": {
+      "item": "minecraft:bucket"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "F": {
+      "item": "earths_core:cooling_unit"
+    },
+    "P": {
+      "item": "earths_core:fluid_pipe"
+    }
+  },
+  "pattern": [
+    "ACA",
+    "PFP",
+    "ABA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:active_cooler"
+  }
+}

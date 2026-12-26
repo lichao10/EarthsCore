@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "earths_core:copper_plate"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "earths_core:steel_rod"
+    }
+  },
+  "pattern": [
+    " C ",
+    "GRG",
+    " S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:logging_probe"
+  }
+}

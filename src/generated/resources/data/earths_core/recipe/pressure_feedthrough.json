@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "earths_core:copper_plate"
+    },
+    "F": {
+      "item": "earths_core:fe_cable"
+    },
+    "H": {
+      "item": "earths_core:core_pressure_hull"
+    },
+    "I": {
+      "item": "earths_core:item_pipe"
+    },
+    "P": {
+      "item": "earths_core:fluid_pipe"
+    }
+  },
+  "pattern": [
+    "HCH",
+    "FPI",
+    "HCH"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:pressure_feedthrough"
+  }
+}

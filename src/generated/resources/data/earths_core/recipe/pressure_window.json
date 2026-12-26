@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "H": {
+      "item": "earths_core:core_pressure_hull"
+    }
+  },
+  "pattern": [
+    "HGH",
+    "GGG",
+    "HGH"
+  ],
+  "result": {
+    "count": 4,
+    "id": "earths_core:pressure_window"
+  }
+}

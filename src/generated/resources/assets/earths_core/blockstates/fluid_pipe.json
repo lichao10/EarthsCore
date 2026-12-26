@@ -1,0 +1,176 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "observable": "true"
+      },
+      "apply": {
+        "model": "earths_core:block/fluid_pipe"
+      }
+    },
+    {
+      "when": {
+        "observable": "false"
+      },
+      "apply": {
+        "model": "earths_core:block/fluid_pipe_closed_core"
+      }
+    },
+    {
+      "when": {
+        "north": "false"
+      },
+      "apply": {
+        "model": "earths_core:block/fluid_pipe_cap_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "observable": "false"
+      },
+      "apply": {
+        "model": "earths_core:block/fluid_pipe_north"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "observable": "true"
+      },
+      "apply": {
+        "model": "earths_core:block/fluid_pipe_north_window"
+      }
+    },
+    {
+      "when": {
+        "south": "false"
+      },
+      "apply": {
+        "model": "earths_core:block/fluid_pipe_cap_south"
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "observable": "false"
+      },
+      "apply": {
+        "model": "earths_core:block/fluid_pipe_south"
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "observable": "true"
+      },
+      "apply": {
+        "model": "earths_core:block/fluid_pipe_south_window"
+      }
+    },
+    {
+      "when": {
+        "east": "false"
+      },
+      "apply": {
+        "model": "earths_core:block/fluid_pipe_cap_east"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "observable": "false"
+      },
+      "apply": {
+        "model": "earths_core:block/fluid_pipe_east"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "observable": "true"
+      },
+      "apply": {
+        "model": "earths_core:block/fluid_pipe_east_window"
+      }
+    },
+    {
+      "when": {
+        "west": "false"
+      },
+      "apply": {
+        "model": "earths_core:block/fluid_pipe_cap_west"
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "observable": "false"
+      },
+      "apply": {
+        "model": "earths_core:block/fluid_pipe_west"
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "observable": "true"
+      },
+      "apply": {
+        "model": "earths_core:block/fluid_pipe_west_window"
+      }
+    },
+    {
+      "when": {
+        "up": "false"
+      },
+      "apply": {
+        "model": "earths_core:block/fluid_pipe_cap_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "observable": "false"
+      },
+      "apply": {
+        "model": "earths_core:block/fluid_pipe_up"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "observable": "true"
+      },
+      "apply": {
+        "model": "earths_core:block/fluid_pipe_up_window"
+      }
+    },
+    {
+      "when": {
+        "down": "false"
+      },
+      "apply": {
+        "model": "earths_core:block/fluid_pipe_cap_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "observable": "false"
+      },
+      "apply": {
+        "model": "earths_core:block/fluid_pipe_down"
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "observable": "true"
+      },
+      "apply": {
+        "model": "earths_core:block/fluid_pipe_down_window"
+      }
+    }
+  ]
+}

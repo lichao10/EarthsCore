@@ -1,0 +1,26 @@
+{
+  "parent": "earths_core:expedition/moho_project",
+  "criteria": {
+    "certified": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.earths_core.thermal_project.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "earths_core:steam_turbine"
+    },
+    "title": {
+      "translate": "advancement.earths_core.thermal_project.title"
+    }
+  },
+  "requirements": [
+    [
+      "certified"
+    ]
+  ]
+}

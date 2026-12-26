@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "earths_core:core_shield_alloy"
+    },
+    "B": {
+      "item": "earths_core:thermal_drill_bit"
+    },
+    "P": {
+      "item": "earths_core:phase_ceramic"
+    }
+  },
+  "pattern": [
+    " A ",
+    "ABA",
+    " P "
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:plasma_drill_bit"
+  }
+}

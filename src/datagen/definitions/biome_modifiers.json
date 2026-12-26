@@ -1,0 +1,32 @@
+{
+  "earths_core:add_phase_one_ores": {
+    "type": "neoforge:add_features",
+    "biomes": "#minecraft:is_overworld",
+    "features": [
+      "earths_core:bauxite",
+      "earths_core:cassiterite",
+      "earths_core:galena",
+      "earths_core:sphalerite",
+      "earths_core:pentlandite",
+      "earths_core:chromite",
+      "earths_core:wolframite",
+      "earths_core:molybdenite"
+    ],
+    "step": "underground_ores"
+  },
+  "earths_core:add_regional_ores": {
+    "type": "neoforge:add_features",
+    "biomes": "#minecraft:is_overworld",
+    "features": [
+      "earths_core:bauxite_regional",
+      "earths_core:cassiterite_regional",
+      "earths_core:galena_regional",
+      "earths_core:sphalerite_regional",
+      "earths_core:pentlandite_regional",
+      "earths_core:chromite_regional",
+      "earths_core:wolframite_regional",
+      "earths_core:molybdenite_regional"
+    ],
+    "step": "underground_ores"
+  }
+}

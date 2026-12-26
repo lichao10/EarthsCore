@@ -1,0 +1,57 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "earths_core:block/fe_cable"
+      }
+    },
+    {
+      "apply": {
+        "model": "earths_core:block/fe_cable_north"
+      },
+      "when": {
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "earths_core:block/fe_cable_east"
+      },
+      "when": {
+        "east": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "earths_core:block/fe_cable_south"
+      },
+      "when": {
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "earths_core:block/fe_cable_west"
+      },
+      "when": {
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "earths_core:block/fe_cable_up"
+      },
+      "when": {
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "earths_core:block/fe_cable_down"
+      },
+      "when": {
+        "down": "true"
+      }
+    }
+  ]
+}

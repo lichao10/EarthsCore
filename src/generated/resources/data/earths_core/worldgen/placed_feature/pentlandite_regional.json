@@ -1,0 +1,37 @@
+{
+  "feature": "earths_core:pentlandite",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 3
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "max_inclusive": {
+          "absolute": 48
+        },
+        "min_inclusive": {
+          "absolute": -48
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "earths_core:mineral_region",
+      "chance": 0.8,
+      "mineral": "pentlandite",
+      "provinces": [
+        "rift_zone",
+        "volcanic_province"
+      ],
+      "regional": true
+    }
+  ]
+}

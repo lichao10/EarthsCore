@@ -1,0 +1,26 @@
+{
+  "parent": "earths_core:expedition/crust_survey",
+  "criteria": {
+    "certified": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.earths_core.moho_project.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "earths_core:wellhead"
+    },
+    "title": {
+      "translate": "advancement.earths_core.moho_project.title"
+    }
+  },
+  "requirements": [
+    [
+      "certified"
+    ]
+  ]
+}

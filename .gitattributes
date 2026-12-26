@@ -1,0 +1,81 @@
+# Disable autocrlf on generated files, they always generate with LF
+# Add any extra files or paths here to make git stop saying they
+# are changed when only line endings change.
+src/generated/**/.cache/* text eol=lf
+src/generated/**/*.json text eol=lf
+# Verification reports carry SHA-256 checksums; keep their exact serialized bytes on Windows.
+docs/verification/**/*.json text eol=lf
+docs/verification/**/*.sha256 text eol=lf
+# Signed reports preserve their historical serialized bytes, including their original line endings.
+docs/verification/expedition-preview/** -text whitespace=-blank-at-eol,cr-at-eol
+docs/verification/submersible-preview/** -text whitespace=-blank-at-eol,cr-at-eol
+docs/verification/*-verification.json -text whitespace=cr-at-eol
+# Native evidence logs retain their hashed bytes, including the loader's trailing spaces.
+docs/verification/shale-core-development/*.log -text whitespace=-blank-at-eol,cr-at-eol
+docs/verification/shale-stage/** -text whitespace=-blank-at-eol,cr-at-eol
+docs/verification/thermal-core-development/** -text whitespace=-blank-at-eol,cr-at-eol
+docs/verification/thermal-field-development/** -text whitespace=-blank-at-eol,cr-at-eol
+docs/verification/thermal-acquisition-development/** -text whitespace=-blank-at-eol,cr-at-eol
+docs/verification/thermal-doublet-development/** -text whitespace=-blank-at-eol,cr-at-eol
+docs/verification/thermal-load-development/** -text whitespace=-blank-at-eol,cr-at-eol
+docs/verification/thermal-energy-development/** -text whitespace=-blank-at-eol,cr-at-eol
+docs/verification/thermal-long-development/** -text whitespace=-blank-at-eol,cr-at-eol
+src/main/resources/assets/earths_core/models/block/completion_manifold.json text eol=lf
+src/main/resources/assets/earths_core/models/item/completion_manifold.json text eol=lf
+src/main/resources/assets/earths_core/lang/*.json text eol=lf
+docs/verification/phase-preview/** -text whitespace=-blank-at-eol,cr-at-eol
+docs/verification/manufacturing-preview/** -text whitespace=-blank-at-eol,cr-at-eol
+src/main/resources/data/minecraft/tags/block/mineable/pickaxe.json text eol=lf
+
+docs/verification/well-recovery-preview/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/engineering-certificates-preview/** -text whitespace=-blank-at-eol,cr-at-eol
+docs/verification/production-control-preview/** -text whitespace=-blank-at-eol,cr-at-eol
+docs/verification/current-playthrough/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/jei-preview/** -text whitespace=-blank-at-eol,cr-at-eol
+docs/verification/thermal-current-interrupted/** -text whitespace=-blank-at-eol,cr-at-eol
+docs/verification/drilling-operation-preview/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/thermal-multiplayer-current/** -text whitespace=-blank-at-eol,cr-at-eol
+docs/verification/thermal-current-long/** -text whitespace=-blank-at-eol,cr-at-eol
+docs/verification/thermal-current-chinese/** -text whitespace=-blank-at-eol,cr-at-eol
+docs/verification/emi-preview/** -text whitespace=-blank-at-eol,cr-at-eol
+docs/verification/industrial-coexistence/** -text whitespace=-blank-at-eol,cr-at-eol
+docs/verification/current-integration/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/automation-ports-preview/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/automation-ports-integration/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/item-network-preview/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/item-network-integration/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/production-pressure-preview/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/production-pressure-integration/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/deep-scale-current/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/deep-scale-integration/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/engineering-budget-preview/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/engineering-budget-integration/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/core-magnetic-preview/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/core-magnetic-integration/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/cargo-reserve-preview/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/cargo-reserve-integration/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/chain-supply-current/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/chain-supply-integration/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/well-comparison-preview/** -text whitespace=-blank-at-eol,cr-at-eol
+
+docs/verification/well-comparison-integration/** -text whitespace=-blank-at-eol,cr-at-eol

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:bucket"
+    },
+    "P": {
+      "item": "earths_core:fluid_pipe"
+    },
+    "R": {
+      "item": "earths_core:iron_rod"
+    },
+    "S": {
+      "item": "earths_core:steel_plate"
+    }
+  },
+  "pattern": [
+    "SRS",
+    "PBP",
+    "SRS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:cooling_tower"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "earths_core:pressure_alloy_ingot"
+    },
+    "F": {
+      "item": "earths_core:alloy_furnace"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "AAA",
+    "PFP",
+    "ARA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "earths_core:hpht_press"
+  }
+}
